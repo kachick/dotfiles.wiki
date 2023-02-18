@@ -14,7 +14,6 @@
 /usr/bin/tmux
 /usr/bin/screen
 /usr/bin/sh
-/home/kachick/.nix-profile/bin/bash
 /home/kachick/.nix-profile/bin/zsh
 
 > chsh -s /home/kachick/.nix-profile/bin/zsh kachick
