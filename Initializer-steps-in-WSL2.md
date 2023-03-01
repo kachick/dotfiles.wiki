@@ -79,7 +79,7 @@ to configure Home Manager. Run 'man home-configuration.nix' to
 see all available options.
 ```
 
-# Ensure current git config
+# Check current git config
 
 ```console
 > git config --list
