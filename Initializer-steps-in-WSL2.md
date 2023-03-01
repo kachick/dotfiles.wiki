@@ -78,3 +78,12 @@ All done! The home-manager tool should now be installed and you can edit
 to configure Home Manager. Run 'man home-configuration.nix' to
 see all available options.
 ```
+
+# Font
+
+Install windows side
+
+https://github.com/adobe-fonts/source-code-pro/releases/latest
+Donwload and unarchive `OTF-` file
+Execute `SourceCodePro-Regular.otf`
+Click `Install` button
