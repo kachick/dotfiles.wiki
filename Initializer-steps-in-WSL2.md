@@ -87,3 +87,47 @@ https://github.com/adobe-fonts/source-code-pro/releases/latest
 Donwload and unarchive `OTF-` file
 Execute `SourceCodePro-Regular.otf`
 Click `Install` button
+
+# Windows Terminal
+
+Insert this schema into the settings.json
+
+```json
+    {
+      "background": "#0C0C0C",
+      "black": "#0C0C0C",
+      "blue": "#4C99D3",
+      "brightBlack": "#585A58",
+      "brightBlue": "#729FCF",
+      "brightCyan": "#76BBCA",
+      "brightGreen": "#767E2B",
+      "brightPurple": "#5F4190",
+      "brightRed": "#D18EA6",
+      "brightWhite": "#B1B5AE",
+      "brightYellow": "#77592E",
+      "cursorColor": "#FACDF8",
+      "cyan": "#389AAC",
+      "foreground": "#D3D7CF",
+      "green": "#7BB75B",
+      "name": "kachick",
+      "purple": "#A57FC4",
+      "red": "#CE3E60",
+      "selectionBackground": "#FAAFD4",
+      "white": "#F9FAF6",
+      "yellow": "#E8B32A"
+    }
+```
+
+And enabled as below
+
+```json
+    "defaults": {
+      "colorScheme": "kachick",
+      "cursorShape": "bar",
+      "font": {
+        "face": "Source Code Pro"
+      },
+      "opacity": 90,
+      "useAcrylic": false
+    },
+```
