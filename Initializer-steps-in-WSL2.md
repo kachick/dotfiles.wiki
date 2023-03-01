@@ -83,10 +83,10 @@ see all available options.
 
 Install windows side
 
-https://github.com/adobe-fonts/source-code-pro/releases/latest
-Donwload and unarchive `OTF-` file
-Execute `SourceCodePro-Regular.otf`
-Click `Install` button
+1. https://github.com/adobe-fonts/source-code-pro/releases/latest
+1. Donwload and unarchive `OTF-` file
+1. Execute `SourceCodePro-Regular.otf`
+1. Click `Install` button
 
 # Windows Terminal
 
@@ -118,7 +118,7 @@ Insert this schema into the settings.json
     }
 ```
 
-And enabled as below
+And enable as below
 
 ```json
     "defaults": {
