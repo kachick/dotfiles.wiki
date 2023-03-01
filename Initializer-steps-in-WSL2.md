@@ -9,6 +9,17 @@ Paset it into https://github.com/settings/ssh/new
 
 See https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
 
+# Check Ubuntu version
+
+```console
+[nix-shell:~/repos/dotfiles]$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 22.04.1 LTS
+Release:        22.04
+Codename:       jammy
+```
+
 # home-manager
 
 Activation script failed when generating lockfiles
