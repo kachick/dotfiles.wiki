@@ -8,3 +8,62 @@
 Paset it into https://github.com/settings/ssh/new
 
 See https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
+# home-manager
+
+Activation script failed when generating lockfiles
+
+Might be related to https://github.com/nix-community/home-manager/issues/2325#issuecomment-976192660
+
+```
+[nix-shell:~/repos/dotfiles]$ nix-shell '<home-manager>' -A install
+Starting Home Manager activation
+error: opening lock file '/nix/var/nix/profiles/per-user/kachick/home-manager.lock': No such file or directory
+Uh oh, the installation failed! Please create an issue at
+
+    https://github.com/nix-community/home-manager/issues
+
+if the error seems to be the fault of Home Manager.
+
+[nix-shell:~/repos/dotfiles]$ ls /nix/var/nix/profiles/per-user/kachick
+ls: cannot access '/nix/var/nix/profiles/per-user/kachick': No such file or directory
+
+[nix-shell:~/repos/dotfiles]$ mkdir -p /nix/var/nix/profiles/per-user/kachick
+
+[nix-shell:~/repos/dotfiles]$ nix-shell '<home-manager>' -A install
+
+Creating initial Home Manager generation...
+
+/nix/store/0izncpf09r2kyzr34i6kp3zbly8wrvc7-home-manager-generation
+Starting Home Manager activation
+Creating profile generation 1
+ln: failed to create symbolic link '/nix/var/nix/gcroots/per-user/kachick/current-home': No such file or directory
+Uh oh, the installation failed! Please create an issue at
+
+    https://github.com/nix-community/home-manager/issues
+
+if the error seems to be the fault of Home Manager.
+
+[nix-shell:~/repos/dotfiles]$ ls /nix/var/nix/gcroots/per-user/kachick/
+ls: cannot access '/nix/var/nix/gcroots/per-user/kachick/': No such file or directory
+
+[nix-shell:~/repos/dotfiles]$ mkdir -p /nix/var/nix/gcroots/per-user/kachick
+
+[nix-shell:~/repos/dotfiles]$ nix-shell '<home-manager>' -A install
+
+Creating initial Home Manager generation...
+
+/nix/store/0izncpf09r2kyzr34i6kp3zbly8wrvc7-home-manager-generation
+Starting Home Manager activation
+User systemd daemon not running. Skipping reload.
+
+There are 84 unread and relevant news items.
+Read them by running the command "home-manager news".
+
+All done! The home-manager tool should now be installed and you can edit
+
+    /home/kachick/.config/nixpkgs/home.nix
+
+to configure Home Manager. Run 'man home-configuration.nix' to
+see all available options.
+```
