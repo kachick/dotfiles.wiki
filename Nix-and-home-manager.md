@@ -1,5 +1,6 @@
-Channel
----
+# Nix and home-manager
+
+## Channel
 
 At 2023-06, dprint in nixpkgs-unstable makes segfault.\
 So prefer released stable version as follows to avoid these issues
