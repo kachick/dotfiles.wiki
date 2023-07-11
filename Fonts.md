@@ -10,6 +10,8 @@ I know you love using lots of different fonts. But start from small.
 * Terminal
   1. `PlemolJP Console NFJ` (It includes Japanese and <https://www.nerdfonts.com/>, it is useful because of [Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664))
 
+In some fonts, `"editor.fontLigatures": "'zero'"` toggles the slashed zero or not. In IBM Plex family, it makes slashed zero. Inconsolata makes non slashed zero.
+
 <detail><summary>How to get `Source Han Code JP` - `源ノ角ゴシック Code JP`</summary>
 1. https://github.com/adobe-fonts/source-code-pro/releases/latest
 1. Donwload and unarchive `OTF-` file
