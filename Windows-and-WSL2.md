@@ -20,18 +20,6 @@ Just update `defaults` section as below
 
 [Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664), See [[Fonts]] for further detail.
 
-
-# SSH
-
-```console
-> ssh-keygen -t ed25519 -C "your_email@example.com"
-> clip < ~/.ssh/id_ed25519.pub
-```
-
-Paste it into https://github.com/settings/ssh/new
-
-See https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
-
 # Check Ubuntu version
 
 ```console
@@ -41,6 +29,26 @@ Distributor ID: Ubuntu
 Description:    Ubuntu 22.04.1 LTS
 Release:        22.04
 Codename:       jammy
+```
+
+# SSH
+
+```console
+> ssh-keygen -t ed25519 -C "kachick1@gmail.com"
+> clip < ~/.ssh/id_ed25519.pub
+```
+
+Paste it into https://github.com/settings/ssh/new
+
+See https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
+# Check current git config
+
+```console
+> git config --list
+user.email=kachick1@gmail.com
+user.name=Kenichi Kamiya
+...
 ```
 
 # home-manager
@@ -102,12 +110,4 @@ to configure Home Manager. Run 'man home-configuration.nix' to
 see all available options.
 ```
 
-# Check current git config
-
-```console
-> git config --list
-user.email=kachick1@gmail.com
-user.name=Kenichi Kamiya
-...
-```
 
