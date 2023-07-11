@@ -1,3 +1,26 @@
+# Windows Terminal
+
+I like One Half Dark, and it is a [default schema](https://learn.microsoft.com/ja-jp/windows/terminal/customize-settings/color-schemes).
+
+Just update `defaults` section as below
+
+```json
+        "defaults": 
+        {
+            "colorScheme": "One Half Dark",
+            "cursorShape": "bar",
+            "font": 
+            {
+                "face": "PlemolJP Console NFJ"
+            },
+            "opacity": 98,
+            "useAcrylic": false
+        },
+```
+
+[Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664), See [[Fonts]] for further detail.
+
+
 # SSH
 
 ```console
@@ -87,26 +110,4 @@ user.email=kachick1@gmail.com
 user.name=Kenichi Kamiya
 ...
 ```
-
-# Windows Terminal
-
-I like One Half Dark, and it is a [default schema](https://learn.microsoft.com/ja-jp/windows/terminal/customize-settings/color-schemes).
-
-Just update `defaults` section as below
-
-```json
-        "defaults": 
-        {
-            "colorScheme": "One Half Dark",
-            "cursorShape": "bar",
-            "font": 
-            {
-                "face": "PlemolJP Console NFJ"
-            },
-            "opacity": 98,
-            "useAcrylic": false
-        },
-```
-
-[Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664), See [[Fonts]] for further detail.
 
