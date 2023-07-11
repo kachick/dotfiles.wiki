@@ -3,7 +3,6 @@ I know you love using lots of different fonts. But start from small.
 * How to find?
   * https://www.programmingfonts.org/
 * Favorite:
-  1. `IntelOne Mono`
   1. `Inconsolata`
   1. `M PLUS 1 Code`
 * Common(Useful for fallback):
