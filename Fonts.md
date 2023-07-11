@@ -2,7 +2,8 @@ I know you love using lots of different fonts. But start from small.
 
 * TL; DR
   * `PlemolJP Console NFJ`
-    * Because of it covers major chacaters both Japanese and nerd fonts. And 2:1 width for English and others.
+    * Because of it covers major chacaters both Japanese and nerd fonts.
+    * 2:1 width for English and Japanese.
     * I like slashed zero style, and IBM plex series can enable it by using `"editor.fontLigatures": "'zero'`.
     * The based IBM Plex Mono and JP have gentle typeface for me.
 * How to find?
