@@ -88,17 +88,6 @@ user.name=Kenichi Kamiya
 ...
 ```
 
-# Font
-
-I know you love using lots of different fonts. But start small, use `Source Code Pro` first.
-
-Install windows side
-
-1. https://github.com/adobe-fonts/source-code-pro/releases/latest
-1. Donwload and unarchive `OTF-` file
-1. Execute `SourceCodePro-Regular.otf`
-1. Click `Install` button
-
 # Windows Terminal
 
 Insert this schema into the settings.json
