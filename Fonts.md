@@ -1,10 +1,17 @@
 I know you love using lots of different fonts. But start from small.
 
+* TL; DR
+  * `PlemolJP Console NFJ`
+    * Because of it covers major chacaters both Japanese and nerd fonts. And 2:1 width for English and others.
+    * I like slashed zero style, and IBM plex series can enable it by using `"editor.fontLigatures": "'zero'`.
+    * The based IBM Plex Mono and JP have gentle typeface for me.
 * How to find?
   * https://www.programmingfonts.org/
 * Favorite
   1. `Inconsolata`
   1. `M PLUS 1 Code`
+  1. IBM Plex Mono
+  1. IBM Plex JP
 * Common
   1. `源ノ角ゴシック Code JP` # Most definitions, so useful for fallback
 * Terminal
