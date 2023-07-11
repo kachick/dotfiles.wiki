@@ -107,3 +107,6 @@ Just update `defaults` section as below
             "useAcrylic": false
         },
 ```
+
+[Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664), See [[Fonts]] for further detail.
+
