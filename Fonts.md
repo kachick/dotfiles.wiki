@@ -2,11 +2,11 @@ I know you love using lots of different fonts. But start from small.
 
 * How to find?
   * https://www.programmingfonts.org/
-* Favorite:
+* Favorite
   1. `Inconsolata`
   1. `M PLUS 1 Code`
-* Common(Useful for fallback):
-  1. `源ノ角ゴシック Code JP` # Most definitions
+* Common
+  1. `源ノ角ゴシック Code JP` # Most definitions, so useful for fallback
 * Terminal
   1. `PlemolJP Console NFJ` (It includes <https://www.nerdfonts.com/>, and [Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664))
 
