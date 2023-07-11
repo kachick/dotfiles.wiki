@@ -24,8 +24,8 @@ Just update `defaults` section as below
 # SSH
 
 ```console
-> ssh-keygen
-> clip.exe < ~/.ssh/id_rsa.pub
+> ssh-keygen -t ed25519 -C "your_email@example.com"
+> clip < ~/.ssh/id_ed25519.pub
 ```
 
 Paste it into https://github.com/settings/ssh/new
