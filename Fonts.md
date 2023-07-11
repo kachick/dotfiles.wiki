@@ -8,9 +8,8 @@ I know you love using lots of different fonts. But start from small.
   1. `M PLUS 1 Code`
 * Common(Useful for fallback):
   1. `源ノ角ゴシック Code JP` # Most definitions
-  1. `PlemolJP Console NFJ`
-* For terminal
-  * https://www.nerdfonts.com/
+* Terminal
+  1. `PlemolJP Console NFJ` (It includes <https://www.nerdfonts.com/>, and [Windows Terminal can not set multiple fonts](https://github.com/microsoft/terminal/issues/2664))
 
 <detail><summary>How to get `Source Han Code JP` - `源ノ角ゴシック Code JP`</summary>
 1. https://github.com/adobe-fonts/source-code-pro/releases/latest
