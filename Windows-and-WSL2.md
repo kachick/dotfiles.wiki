@@ -1,6 +1,6 @@
 # Windows Terminal
 
-I like One Half Dark, and it is a [default schema](https://learn.microsoft.com/ja-jp/windows/terminal/customize-settings/color-schemes).
+I like `One Half Dark`, and it is a [default schema](https://learn.microsoft.com/ja-jp/windows/terminal/customize-settings/color-schemes).
 
 Just update `defaults` section as below
 
