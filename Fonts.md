@@ -3,11 +3,14 @@ I know you love using lots of different fonts. But start from small.
 * How to find?
   * https://www.programmingfonts.org/
 * Favorite:
+  1. `IntelOne Mono`
   1. `Inconsolata`
-  2. `M PLUS 1 Code`
+  1. `M PLUS 1 Code`
 * Common(Useful for fallback):
   1. `源ノ角ゴシック Code JP` # Most definitions
-  2. `PlemolJP Console NFJ`
+  1. `PlemolJP Console NFJ`
+* For terminal
+  * https://www.nerdfonts.com/
 
 1. https://github.com/adobe-fonts/source-code-pro/releases/latest
 1. Donwload and unarchive `OTF-` file
