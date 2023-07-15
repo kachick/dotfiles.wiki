@@ -1,22 +1,2 @@
-* How to change shell
-
-```console
-> sudo vim /etc/shells
-> less /etc/shells
-# /etc/shells: valid login shells
-/bin/sh
-/bin/bash
-/usr/bin/bash
-/bin/rbash
-/usr/bin/rbash
-/bin/dash
-/usr/bin/dash
-/usr/bin/tmux
-/usr/bin/screen
-/usr/bin/sh
-/home/kachick/.nix-profile/bin/zsh
-
-> chsh -s /home/kachick/.nix-profile/bin/zsh kachick
-```
-
-* When login shell has been broken and you are using WSL2, `wsl --user root`
+* Change login shell: [./scripts/register_login_shells.bash](https://github.com/kachick/dotfiles/blob/main/scripts/register_login_shells.bash)
+* Login shell has been broken in WSL2: `wsl --user root`
