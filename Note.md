@@ -1,0 +1,7 @@
+- [About Nix](https://github.com/kachick/times_kachick/issues/204)
+- [Notes for login shell issues](https://github.com/kachick/dotfiles/wiki/Notes-for-login-shell-issues)
+- [Which shell? zsh? bash? fish? nushell?](https://github.com/kachick/times_kachick/issues/184)
+- [docker => singularity](https://github.com/kachick/times_kachick/issues/186)
+- [Note of Pop! OS](https://github.com/kachick/times_kachick/issues/174)
+- [Disable noisy beep](https://github.com/kachick/times_kachick/issues/214)
+- [Colorize vscode](https://github.com/kachick/times_kachick/issues/93)
