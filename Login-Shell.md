@@ -1,2 +1,2 @@
-* Change login shell: [`makers enable_login_shells`](https://github.com/kachick/dotfiles/blob/main/Makefile.toml#L71-L76)
+* Change login shell: [`makers enable_login_shells`](https://github.com/kachick/dotfiles/blob/4ffdf34e3f347970f5c8992ed4d9ba4b195e5d5e/Makefile.toml#L92-L98)
 * Login shell has been broken in WSL2: `wsl --user root`
