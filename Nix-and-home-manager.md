@@ -37,6 +37,15 @@ nix-channel --update
 nix-channel --list
 ```
 
+## How to get sha256 in fetchFromGitHub?
+
+See https://github.com/NixOS/nixpkgs/issues/191128
+
+- ✅ nix-shell --packages nix-prefetch-git jq --run 'nix-prefetch-git --quiet --rev 3ee95536106c11073d6ff466c1681cde3100138
+3 https://github.com/oh-my-fish/plugin-foreign-env.git | jq .hash'
+- ✅ Assume by `lib.fakeSha256` at first, you can get the hash with an error message
+- ❌ `nix-prefetch-url --unpack <~.tar.gz>`
+
 ## Links
 
 - https://nix-community.github.io/home-manager/index.html
