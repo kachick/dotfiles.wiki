@@ -35,7 +35,7 @@ Codename:       jammy
 
 ```console
 > ssh-keygen -t ed25519 -C "kachick1@gmail.com"
-> clip < ~/.ssh/id_ed25519.pub
+> clip.exe < ~/.ssh/id_ed25519.pub
 ```
 
 Paste it into https://github.com/settings/ssh/new
