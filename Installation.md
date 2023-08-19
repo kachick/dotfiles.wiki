@@ -1,5 +1,7 @@
 Not yet summarized to one-liner, actual steps on WSL2 are below
 
+## Install Nix
+
 ```bash
 # Ensure systemd is enabled if you on WSL2
 vim /etc/wsl.conf
@@ -7,19 +9,35 @@ vim /etc/wsl.conf
 sh <(curl -L https://nixos.org/nix/install) --daemon
 # Restart shell session
 bash
+```
 
-# Setup working directory
+## Setup working directory
+
+```bash
 mkdir -p repos
 cd repos
 git clone https://github.com/kachick/dotfiles.git
 cd dotfiles
+```
 
+## Install home-manager and dotfiles
+
+```bash
 # https://discourse.nixos.org/t/error-experimental-nix-feature-nix-command-is-disabled/18089/3
 nix --extra-experimental-features nix-command --extra-experimental-features flakes develop
 makers build
 ./dist/add_nix_channels
 nix-shell '<home-manager>' -A install
 makers apply
+```
+
+## Switch login shell
+
+```bash
+z dotfiles
+direnv allow
+sudo -E ./dist/enable_nix_login_shells
+chsh -s /home/kachick/.nix-profile/bin/zsh "$(whoami)"
 ```
 
 Restore shell histories from anywhere
