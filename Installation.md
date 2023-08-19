@@ -31,11 +31,12 @@ nix-shell '<home-manager>' -A install
 makers apply
 ```
 
-## Switch login shell
+## Complete working directory setups and switch login shell
 
 ```bash
 z dotfiles
 direnv allow
+git remote set-url origin git@github.com:kachick/dotfiles.git
 sudo -E ./dist/enable_nix_login_shells
 chsh -s /home/kachick/.nix-profile/bin/zsh "$(whoami)"
 ```
