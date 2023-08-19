@@ -11,7 +11,7 @@ Just update `defaults` section as below
             "cursorShape": "bar",
             "font": 
             {
-                "face": "PlemolJP Console NFJ"
+                "face": "PlemolJP Console NF"
             },
             "opacity": 98,
             "useAcrylic": false
