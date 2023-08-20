@@ -5,7 +5,7 @@ Not yet summarized to one-liner, actual steps on WSL2 are below
 Check latest installation steps of [Nix](https://nixos.org/) package manager, last my experience is below
 
 ```bash
-# Ensure systemd is enabled if you on WSL2
+# Make sure systemd is enabled if you on WSL2
 vim /etc/wsl.conf
 # If enabled systemd, prefer multiuser nix installation
 sh <(curl -L https://nixos.org/nix/install) --daemon
