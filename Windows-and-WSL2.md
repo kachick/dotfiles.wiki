@@ -42,6 +42,14 @@ Paste it into https://github.com/settings/ssh/new
 
 See https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
 
+If you can't find ssh-agent in current process, systemctl may be restarted by manual, I don't know why cannot started by home-manager, this is workaround
+
+```bash
+ps -ef | grep ssh
+systemctl --user enable --now ssh-agent
+ps -ef | grep ssh
+```
+
 # Check current git config
 
 ```console
