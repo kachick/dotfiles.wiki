@@ -7,7 +7,7 @@ Check latest installation steps of [Nix](https://nixos.org/) package manager, la
 ```bash
 # Make sure systemd is enabled if you on WSL2
 vim /etc/wsl.conf
-# If enabled systemd, prefer multiuser nix installation
+# If systemd is enabled, prefer multiuser nix installation
 sh <(curl -L https://nixos.org/nix/install) --daemon
 # Restart shell session
 bash
