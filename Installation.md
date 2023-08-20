@@ -31,7 +31,7 @@ Check latest installation steps of [home-manager](https://github.com/nix-communi
 ```bash
 # https://discourse.nixos.org/t/error-experimental-nix-feature-nix-command-is-disabled/18089/3
 nix --extra-experimental-features nix-command --extra-experimental-features flakes develop
-makers build
+makers setup
 ./dist/add_nix_channels
 nix-shell '<home-manager>' -A install
 makers apply
