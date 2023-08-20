@@ -13,6 +13,8 @@ sh <(curl -L https://nixos.org/nix/install) --daemon
 bash
 ```
 
+Using [another installer](https://determinate.systems/posts/determinate-nix-installer) as [CI](https://github.com/kachick/dotfiles/blob/95c86c3710076cfec00b4f006ce493eca40ce36b/.github/workflows/ci-home.yml#L35) may be better, but I didn't try
+
 ## Setup working directory
 
 ```bash
