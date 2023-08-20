@@ -2,6 +2,8 @@ Not yet summarized to one-liner, actual steps on WSL2 are below
 
 ## Install Nix
 
+Check latest installation steps of [Nix](https://nixos.org/) package manager, last my experience is below
+
 ```bash
 # Ensure systemd is enabled if you on WSL2
 vim /etc/wsl.conf
@@ -21,6 +23,8 @@ cd dotfiles
 ```
 
 ## Install home-manager and dotfiles
+
+Check latest installation steps of [home-manager](https://github.com/nix-community/home-manager), last my experience is below
 
 ```bash
 # https://discourse.nixos.org/t/error-experimental-nix-feature-nix-command-is-disabled/18089/3
