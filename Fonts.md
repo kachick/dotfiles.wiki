@@ -1,7 +1,7 @@
 I know you love using lots of different fonts. But start from small.
 
 * TL; DR
-  * `PlemolJP Console NFJ`
+  * `PlemolJP Console NF`
     * Pros
       * It covers both Japanese and Nerd fonts in one font.
       * 2:1 width for English and Japanese.
