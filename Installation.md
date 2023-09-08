@@ -1,4 +1,7 @@
-Not yet summarized to one-liner, actual steps on WSL2 are below
+Go to [README](https://github.com/kachick/dotfiles/blob/main/README.md) for latest steps
+
+<details>
+<summary>Following information are old one, just keeping as a history</summary>
 
 ## Install Nix
 
@@ -48,3 +51,6 @@ chsh -s /home/kachick/.nix-profile/bin/zsh "$(whoami)"
 ```
 
 Restore shell histories from anywhere
+
+</details>
+
