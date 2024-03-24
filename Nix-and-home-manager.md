@@ -48,3 +48,8 @@ See https://github.com/NixOS/nixpkgs/issues/191128
 ## Links
 
 - https://nix-community.github.io/home-manager/index.html
+
+## How to override 
+
+https://nixos.wiki/wiki/Overlays#Overriding_a_version
+https://stackoverflow.com/questions/65970915/how-can-i-override-a-package-source-in-nix
