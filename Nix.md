@@ -1,4 +1,8 @@
-# Nix and home-manager
+# Nix
+
+## Builders
+
+https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/build-support/trivial-builders/default.nix
 
 ## How to get sha256 in fetchFromGitHub?
 
@@ -8,9 +12,6 @@ See https://github.com/NixOS/nixpkgs/issues/191128
 - ✅ Assume by `lib.fakeSha256` at first, you can get the hash with an error message
 - ❌ `nix-prefetch-url --unpack <~.tar.gz>`
 
-## Links
-
-- https://nix-community.github.io/home-manager/index.html
 
 ## How to override 
 
