@@ -4,7 +4,7 @@
 * `cdt`: Move to new temporal directory
 * `cdg`: Move to repository
 * `zi`: Move to directory which often used
-* `z dot`: Move this repository 
+* `z dot`: May move to this repository 
 
 # History
 
