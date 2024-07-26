@@ -1,6 +1,6 @@
 # Move directory
 
-* ALT+C: Move directory put in `./` with fd + fzf
+* Alt+c: Move directory put in `./` with fd + fzf
 * `cdt`: Move to new temporal directory
 * `cdg`: Move to repository
 
