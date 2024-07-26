@@ -10,3 +10,7 @@
 * `prs`: List Pull Requests
 * `g`: alias for git
 * `git lf`: fast log walker
+
+# History
+
+* Ctrl+r
