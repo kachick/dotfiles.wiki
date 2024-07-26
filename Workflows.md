@@ -20,4 +20,5 @@
 * `prs`: List and operate Pull Requests
 * `g`: alias for git
 * `git lf`: fast log walker
+* `git all`: Refresh and prepare current repository
 
