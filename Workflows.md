@@ -3,6 +3,8 @@
 * Alt+c: Move directory put in `./` with fd + fzf
 * `cdt`: Move to new temporal directory
 * `cdg`: Move to repository
+* `zi`: Move to directory which often used
+* `z dot`: Move this repository 
 
 # History
 
