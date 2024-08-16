@@ -1,5 +1,7 @@
 You should remember different keybindings and commands from vim
 
+- <https://docs.helix-editor.com/keymap.html>
+
 List mandatory here
 ---
 
@@ -10,4 +12,4 @@ List mandatory here
 Restrictions
 ---
 
-[No terminal](https://github.com/helix-editor/helix/issues/1976)
+- [No terminal](https://github.com/helix-editor/helix/issues/1976)
