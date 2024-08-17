@@ -15,6 +15,8 @@ List mandatory here
 - `u` # undo, and `U` means redo vice versa  
 - `d` # Delete current selection. `c` will be insert mode after deletion
 - `Ctrl+w` # Window mode, `v` - vsplit, `s` - hsplit, `q` - close the window
+- `Ctrl+c` # Comment-in/out toggle
+- `C` # Multiple cursors. Make 1 cursor again with `,` 
 
 Don't
 ---
