@@ -9,6 +9,7 @@ List mandatory here
 - `/` # Search mode. `n` and `N` focus to next and prev match
 - `v` # Select mode
 - `x` # Select current line. `xx` and `2x` means same.
+- `s` # After selected, `s` matches multiple as find
 - `w`, `e`, `b` # Select and move around current words
 - `g d` # Goto Definition. Usable since [enabling LSP](https://github.com/kachick/dotfiles/pull/745)
 - `y`, `p` # Copy(Yank) and Paste. `Space y` `Space p` will copy to clipboard
