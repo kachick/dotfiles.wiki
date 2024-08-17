@@ -17,6 +17,11 @@ List mandatory here
 - `d` # Delete current selection. `c` will be insert mode after deletion
 - `Ctrl+w` # Window mode, `v` - vsplit, `s` - hsplit, `q` - close the window
 
+Don't
+---
+
+- [Select always be yank](https://github.com/helix-editor/helix/discussions/6351#discussioncomment-5350905) 
+
 Restrictions
 ---
 
