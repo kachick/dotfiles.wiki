@@ -11,8 +11,7 @@ List mandatory here
 - `x` # Select current line. `xx` and `2x` means same.
 - `w`, `e`, `b` # Select and move around current words
 - `g d` # Goto Definition. Useable since [enabling LSP](https://github.com/kachick/dotfiles/pull/745)
-- `Space y` # Copy to clipboard
-- `Space p` # Paste from clipboard
+- `y`, `p` # Copy(Yank) and Paste. `Space y` `Space p` will copy to clipboard
 - `u` # Undo, and `U` vice versa  
 - `d` # Delete current selection. `c` will be insert mode after deletion
 - `Ctrl+w` # Window mode, `v` - vsplit, `s` - hsplit, `q` - close the window
