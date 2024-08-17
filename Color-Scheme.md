@@ -6,3 +6,4 @@ Candidates
 - [Blueberry Dark Theme](https://github.com/peymanslh/vscode-blueberry-dark-theme) => [Forked for better brackets](https://github.com/kachick/vscode-blueberry-brackets-dark-theme)
 - Sequoia Monochrome
 - Base16 Icy Dark - https://github.com/icyphox/base16-icy-scheme
+- Base16 Oxocarbon - https://github.com/nyoom-engineering/base16-oxocarbon
