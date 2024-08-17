@@ -14,7 +14,7 @@ List mandatory here
 - `Space y` # Copy to clipboard
 - `Space p` # Paste from clipboard
 - `u` # Undo, and `U` vice versa  
-- `d` # Delete current selection
+- `d` # Delete current selection. `c` will be insert mode after deletion
 - `Ctrl+w` # Window mode, `v` - vsplit, `s` - hsplit, `q` - close the window
 
 Restrictions
