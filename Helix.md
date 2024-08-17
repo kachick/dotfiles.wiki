@@ -6,6 +6,7 @@ List mandatory here
 ---
 
 - `i`, `a` # Insert mode before/after. `I` and `A` are the line versions
+- `/` # Search mode
 - `v` # Select mode
 - `x` # Select current line
 - `w`, `e`, `b` # Select and move around current words
@@ -14,6 +15,7 @@ List mandatory here
 - `Space p` # Paste from clipboard
 - `u` # Undo, and `U` vice versa  
 - `d` # Delete current selection
+- `Ctrl+w` # Window mode, `v` - vsplit, `s` - hsplit, `q` - close the window
 
 Restrictions
 ---
