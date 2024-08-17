@@ -8,7 +8,7 @@ List mandatory here
 - `i`, `a` # Insert mode before/after. `I` and `A` are the line versions
 - `/` # Search mode
 - `v` # Select mode
-- `x` # Select current line
+- `x` # Select current line. `xx` and `2x` means same.
 - `w`, `e`, `b` # Select and move around current words
 - `g d` # Goto Definition. Useable since [enabling LSP](https://github.com/kachick/dotfiles/pull/745)
 - `Space y` # Copy to clipboard
