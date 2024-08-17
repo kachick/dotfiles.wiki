@@ -6,7 +6,7 @@ List mandatory here
 ---
 
 - `i`, `a` # Insert mode before/after. `I` and `A` are the line versions
-- `/` # Search mode
+- `/` # Search mode. `n` and `N` focus to next and prev match
 - `v` # Select mode
 - `x` # Select current line. `xx` and `2x` means same.
 - `w`, `e`, `b` # Select and move around current words
