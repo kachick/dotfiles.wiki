@@ -1,5 +1,5 @@
 Spotify
 
 - `Ctrl+./`: List keys
-- `Space`: Stop
+- `Space`: Toggle Stop
 - `Ctrl+Left` `Ctrl+Right`: Prev/Next
