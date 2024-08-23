@@ -26,6 +26,15 @@ Search
 - `Space + f` - fzf like filename picker
 - `Space + /` - ripgrep like global search
 
+Bulk Edit
+---
+
+https://github.com/BurntSushi/ripgrep/issues/1877#issuecomment-850557751
+
+```bash
+rg --vimgrep --fixed-strings 'kachick' | cut --delimiter=':' --fields='1-3' | xargs --max-lines=3 hx --hsplit
+```
+
 Don't
 ---
 
