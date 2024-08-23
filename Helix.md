@@ -20,6 +20,12 @@ List mandatory here
 - `C` # Multiple cursors. Make 1 cursor again with **`,`** 
 - `3x Alt-s &` # Align table in the selected 3 lines (& is the align, but require Alt-s for multi cursors) 
 
+Search
+---
+
+- `Space + f` - fzf like filename picker
+- `Space + /` - ripgrep like global search
+
 Don't
 ---
 
