@@ -29,11 +29,7 @@ Search
 Bulk Edit
 ---
 
-https://github.com/BurntSushi/ripgrep/issues/1877#issuecomment-850557751
-
-```bash
-rg --vimgrep --fixed-strings 'kachick' | cut --delimiter=':' --fields='1-3' | xargs --max-lines=3 hx --hsplit
-```
+https://github.com/kachick/dotfiles/commit/c7121ac6526d0a3e7d637fad2628aa3cc98cb91a
 
 Don't
 ---
