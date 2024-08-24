@@ -1,6 +1,7 @@
 You should remember different keybindings and commands from vim
 
 - <https://docs.helix-editor.com/keymap.html>
+- <https://github.com/helix-editor/helix/wiki/FAQ#change-cursor-shape-on-mode-change-bar-cursor-on-insert-mode-block-on-normal-mode-etc>
 
 List mandatory here
 ---
