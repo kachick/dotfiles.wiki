@@ -1,0 +1,1 @@
+- No feature to change icons: https://github.com/zed-industries/zed/issues/8843
