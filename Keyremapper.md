@@ -4,7 +4,6 @@ NixOS
 * https://github.com/xremap/nix-flake => https://github.com/kachick/dotfiles/issues/784
 * https://github.com/rvaiya/keyd
 * https://github.com/NixOS/nixpkgs/pull/181361#issuecomment-2018146424
-* https://github.com/houmain/keymapper
 * https://github.com/sezanzeb/input-remapper
 
 Windows
@@ -17,3 +16,8 @@ macOS
 ---
 
 * https://karabiner-elements.pqrs.org/
+
+Cross-Platform
+---
+
+* https://github.com/houmain/keymapper
