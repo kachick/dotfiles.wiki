@@ -20,4 +20,4 @@ macOS
 Cross-Platform
 ---
 
-* https://github.com/houmain/keymapper
+* https://github.com/houmain/keymapper # on macOS, actually depends on [Karabiner-Element's](https://karabiner-elements.pqrs.org/) virtual device driver
