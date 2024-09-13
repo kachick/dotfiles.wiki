@@ -1,4 +1,4 @@
-NixOS
+Linux
 ---
 
 * https://github.com/xremap/nix-flake => https://github.com/kachick/dotfiles/issues/784
