@@ -9,6 +9,7 @@ Linux
 Windows
 ---
 
+* https://github.com/microsoft/PowerToys
 * https://github.com/karakaram/alt-ime-ahk
 
 
