@@ -1,0 +1,17 @@
+NixOS
+---
+
+* https://github.com/xremap/nix-flake => https://github.com/kachick/dotfiles/issues/784
+* https://github.com/rvaiya/keyd
+* https://github.com/NixOS/nixpkgs/pull/181361#issuecomment-2018146424
+
+Windows
+---
+
+* https://github.com/karakaram/alt-ime-ahk
+
+
+macOS
+---
+
+* https://karabiner-elements.pqrs.org/
