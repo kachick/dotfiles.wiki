@@ -1,1 +1,0 @@
-xremap often will die, then you should restart as `sudo systemctl start xremap`
