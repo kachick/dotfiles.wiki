@@ -1,0 +1,5 @@
+- https://www.mozilla.org/ja/firefox/
+- https://sr.ht/~bptato/chawan/
+- https://github.com/versotile-org/verso
+- https://github.com/servo/servo
+- https://github.com/LadybirdBrowser/ladybird
