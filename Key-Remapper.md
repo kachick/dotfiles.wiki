@@ -1,6 +1,7 @@
 Linux
 ---
 
+* List - https://wiki.archlinux.jp/index.php/%E5%85%A5%E5%8A%9B%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3
 * udevadm # https://zenn.dev/tmtms/articles/202109-remap-key
 * https://github.com/xremap/nix-flake => https://github.com/kachick/dotfiles/issues/784
 * xmodmap => https://github.com/kachick/times_kachick/issues/174
