@@ -26,3 +26,7 @@ You can find the icon in Launchpad
 ## Cloudflare WARP makes IPC Error after reboot
 
 [Enable background run](https://community.cloudflare.com/t/warp-macos-beta-ipc-error/213175/34)
+
+## `error: the user '_nixbld1' in the group 'nixbld' does not exist`
+
+See [GH-838](https://github.com/kachick/dotfiles/issues/838)
