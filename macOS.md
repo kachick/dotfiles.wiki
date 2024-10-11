@@ -21,6 +21,6 @@ You can find the icon in Launchpad
 - https://support.apple.com/ja-jp/guide/mac-help/mh35840/mac
 - https://github.com/nix-community/home-manager/issues/1341#issuecomment-1664548870
 
-## Cloudflare WARP makes IPS Error after reboot
+## Cloudflare WARP makes IPC Error after reboot
 
 [Enable background run](https://community.cloudflare.com/t/warp-macos-beta-ipc-error/213175/34)
