@@ -4,7 +4,7 @@ Several packages are missing or broken for darwin. Or the x86-64 darwin.\
 So you should manually install followings.
 
 - [vscode](https://code.visualstudio.com/download)
-- [zed-editor](https://zed.dev/download)
+- [zed-editor](https://zed.dev/download) # Waiting https://github.com/NixOS/nixpkgs/pull/329653 for use via nix
 - [podman-desktop](https://podman-desktop.io/downloads)
 - [Firefox](https://www.mozilla.org/ja/firefox/all/desktop-release/osx/ja/)
 - [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/)
