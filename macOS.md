@@ -5,7 +5,6 @@ So you should manually install followings.
 
 - [vscode](https://code.visualstudio.com/download)
 - [zed-editor](https://zed.dev/download) # Waiting https://github.com/NixOS/nixpkgs/pull/329653 for use via nix
-- [podman-desktop](https://podman-desktop.io/downloads) # https://github.com/kachick/dotfiles/issues/862
 - [Firefox](https://www.mozilla.org/ja/firefox/all/desktop-release/osx/ja/)
 - [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) # [nixpkgs has that](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/os-specific/darwin/karabiner-elements/default.nix), I didn't consider to be replaced
