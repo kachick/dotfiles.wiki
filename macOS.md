@@ -6,7 +6,7 @@ So you should manually install followings.
 - [vscode](https://code.visualstudio.com/download)
 - [zed-editor](https://zed.dev/download) # Waiting https://github.com/NixOS/nixpkgs/pull/329653 for use via nix
 - [Firefox](https://www.mozilla.org/ja/firefox/all/desktop-release/osx/ja/) # [Marked as bad](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/applications/networking/browsers/firefox/packages.nix#L23C7-L25)
-- [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/)
+- [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/) # [Not yet supported](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/tools/networking/cloudflare-warp/default.nix#L103)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) # [nixpkgs has that](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/os-specific/darwin/karabiner-elements/default.nix), But a bit old and waiting https://github.com/NixOS/nixpkgs/pull/350045
 
 ## Limitations
