@@ -19,7 +19,9 @@ passage git init
    hx "$PASSAGE_IDENTITIES_FILE" # Make sure the editor is not enabling backup features
 
    # Don't include this in passage store to avoid circular references
-   age --decrypt --identity "$PASSAGE_IDENTITIES_FILE" 'pgp-sub-9BE4016A38165CCB.age' | gpg-sq --import
+   age --decrypt --identity "$PASSAGE_IDENTITIES_FILE" 'pgp-sub-9BE4016A38165CCB.age' | gpg --import
+   # Make sure other keys are listed but having `#` in the suffix of `sec` and `ssb`
+   gpg --list-secret-keys
    ```
 
 1. Load minimum secrets from the vaults
@@ -60,6 +62,10 @@ This is caused by encrypted non configured gpg for the AEAD. Disable it with sho
 TODO: <UPDATE ME>
 
 ## GPG
+
+- Abbreviations
+  - sec = **SEC**ret key
+  - ssb = Secret **SuB**key
 
 - How to list keys?
   - 1. `gpg --list-secret-keys --keyid-format=long` # The `sec` first section displays same text as `pub` by `gpg --list-keys --keyid-format=long`
