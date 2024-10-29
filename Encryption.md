@@ -65,7 +65,7 @@ TODO: <UPDATE ME>
 
 - Abbreviations
   - sec = **SEC**ret key
-  - ssb = Secret **SuB**key
+  - ssb = **S**ecret **S**u**B**key
 
 - How to list keys?
   - 1. `gpg --list-secret-keys --keyid-format=long` # The `sec` first section displays same text as `pub` by `gpg --list-keys --keyid-format=long`
