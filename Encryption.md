@@ -18,7 +18,7 @@ passage git init
    git clone 'git@private.example.org:passage-store.git' "$PASSAGE_DIR"
    hx "$PASSAGE_IDENTITIES_FILE" # Make sure the editor is not enabling backup features
 
-   # Saved with: `gpg --export-secret-subkeys --armor '9BE4016A38165CCB' | age --encrypt --passphrase --armor --identity "$PASSAGE_IDENTITIES_FILE" --output 'pgp-sub-9BE4016A38165CCB.age'`
+   # Saved with: `gpg --export-secret-subkeys --armor '9BE4016A38165CCB' | age --encrypt --passphrase --armor --identity "$PASSAGE_IDENTITIES_FILE" --output 'pgp-sub-9BE4016A38165CCB.age' -`
    # Don't include this in passage store to avoid circular references
    age --decrypt --identity "$PASSAGE_IDENTITIES_FILE" 'pgp-sub-9BE4016A38165CCB.age' | gpg-sq --import
    ```
