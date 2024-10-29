@@ -14,6 +14,8 @@ It should be same as `pass init [gpg-id] # content of $PASSWORD_STORE_DIR/.gpg-i
 ## Create vault
 
 ```bash
+gopass init "$PGP_SUB_E_ID"
+
 age-keygen | age --passphrase --armor > "$PASSAGE_IDENTITIES_FILE"
 age --decrypt "$PASSAGE_IDENTITIES_FILE" | age-keygen -y > "$PASSAGE_RECIPIENTS_FILE"
 mkdir -p "$PASSAGE_DIR"
