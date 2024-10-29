@@ -103,7 +103,7 @@ TODO: <UPDATE ME>
 - How to get pubkey to upload?
   - `gpg --armor --export PUBKEY | clip.exe`
 - How to export private key?
-  - `gpg --export-secret-subkeys --armor "${PGP_SUB_E_ID}!" > "pgp-sub-${PGP_SUB_E_ID}" && age --encrypt --armor --identity "$PASSAGE_IDENTITIES_FILE" --output "pgp-sub-${PGP_SUB_E_ID}.age" "pgp-sub-${PGP_SUB_E_ID}" && rm "pgp-sub-${PGP_SUB_E_ID}"`
+  - `gpg --export-secret-subkeys --armor "${PGP_SUB_E_ID}\!" > "pgp-sub-${PGP_SUB_E_ID}" && age --encrypt --armor --identity "$PASSAGE_IDENTITIES_FILE" --output "pgp-sub-${PGP_SUB_E_ID}.age" "pgp-sub-${PGP_SUB_E_ID}" && rm "pgp-sub-${PGP_SUB_E_ID}"`
     - Append `!` suffix
     - Don't use pipe. I have faced errors in connecting to age...
   - `gpg --export-secret-keys --armor > gpg-private.keys.bak` # You should avoid this as much as possible. This way is including all keys.
