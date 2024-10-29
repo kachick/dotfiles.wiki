@@ -1,4 +1,15 @@
-## How to setup secrets
+## Create vault
+
+```bash
+age-keygen | age --passphrase --armor > "$PASSAGE_IDENTITIES_FILE"
+age --decrypt "$PASSAGE_IDENTITIES_FILE" | age-keygen -y > "$PASSAGE_RECIPIENTS_FILE"
+mkdir -p "$PASSAGE_DIR"
+passage git init
+<~/.ssh/id_ed25519 passage insert --multiline ssh
+<"$(rclone config file | tail -1)" passage insert --multiline rclone
+```
+
+## Restore
 
 1. Restore vaults
 
