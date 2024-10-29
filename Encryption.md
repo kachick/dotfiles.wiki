@@ -1,3 +1,14 @@
+## Make sure target subkey
+
+Only need [E] subkey in vault
+
+* Don't touch main(sec) key
+* Don't touch [S] and [C] key. 
+
+```bash
+export PGP_SUB_E_ID=YOUR_PGP_SUBKEY_FOR_ENCRYPTION_ID
+```
+
 ## Create vault
 
 ```bash
@@ -19,7 +30,7 @@ passage git init
    hx "$PASSAGE_IDENTITIES_FILE" # Make sure the editor is not enabling backup features
 
    # Don't include this in passage store to avoid circular references
-   age --decrypt --identity "$PASSAGE_IDENTITIES_FILE" 'pgp-sub-9BE4016A38165CCB.age' | gpg --import
+   age --decrypt --identity "$PASSAGE_IDENTITIES_FILE" "pgp-sub-${PGP_SUB_E_ID}.age" | gpg --import
    # Make sure other keys are listed but having `#` in the suffix of `sec` and `ssb`
    gpg --list-secret-keys
    ```
@@ -92,7 +103,7 @@ TODO: <UPDATE ME>
 - How to get pubkey to upload?
   - `gpg --armor --export PUBKEY | clip.exe`
 - How to export private key?
-  - `gpg --export-secret-subkeys --armor '9BE4016A38165CCB!' > 'pgp-sub-9BE4016A38165CCB' && age --encrypt --armor --identity "$PASSAGE_IDENTITIES_FILE" --output 'pgp-sub-9BE4016A38165CCB.age' 'pgp-sub-9BE4016A38165CCB' && rm 'pgp-sub-9BE4016A38165CCB'`
+  - `gpg --export-secret-subkeys --armor "${PGP_SUB_E_ID}!" > "pgp-sub-${PGP_SUB_E_ID}" && age --encrypt --armor --identity "$PASSAGE_IDENTITIES_FILE" --output "pgp-sub-${PGP_SUB_E_ID}.age" "pgp-sub-${PGP_SUB_E_ID}" && rm "pgp-sub-${PGP_SUB_E_ID}"`
     - Append `!` suffix
     - Don't use pipe. I have faced errors in connecting to age...
   - `gpg --export-secret-keys --armor > gpg-private.keys.bak` # You should avoid this as much as possible. This way is including all keys.
