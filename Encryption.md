@@ -67,6 +67,16 @@ TODO: <UPDATE ME>
   - sec = **SEC**ret key
   - ssb = **S**ecret **S**u**B**key
 
+- Symbols in list
+
+  From man
+
+  ```
+         --list-secret-keys
+         -K     List the specified secret keys.  If no keys are specified, then all known secret keys are listed.  A # after the initial tags sec or ssb means that the secret key or subkey is currently not usable.  We also say that this key has been taken offline (for example, a
+                primary key can be taken offline by exporting the key using the command --export-secret-subkeys).  A > after these tags indicate that the key is stored on a smartcard.  See also --list-keys.
+  ```
+
 - How to list keys?
   - 1. `gpg --list-secret-keys --keyid-format=long` # The `sec` first section displays same text as `pub` by `gpg --list-keys --keyid-format=long`
 - How to add subkey?
