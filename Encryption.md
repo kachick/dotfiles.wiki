@@ -9,6 +9,8 @@ Only need [E] subkey in vault
 export PGP_SUB_E_ID=YOUR_PGP_SUBKEY_FOR_ENCRYPTION_ID
 ```
 
+It should be same as `pass init [gpg-id] # content of $PASSWORD_STORE_DIR/.gpg-id`.
+
 ## Create vault
 
 ```bash
