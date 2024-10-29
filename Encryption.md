@@ -18,7 +18,6 @@ passage git init
    git clone 'git@private.example.org:passage-store.git' "$PASSAGE_DIR"
    hx "$PASSAGE_IDENTITIES_FILE" # Make sure the editor is not enabling backup features
 
-   # Saved with: `gpg --export-secret-subkeys --armor '9BE4016A38165CCB!' | age --encrypt --passphrase --armor --identity "$PASSAGE_IDENTITIES_FILE" --output 'pgp-sub-9BE4016A38165CCB.age' -`
    # Don't include this in passage store to avoid circular references
    age --decrypt --identity "$PASSAGE_IDENTITIES_FILE" 'pgp-sub-9BE4016A38165CCB.age' | gpg-sq --import
    ```
@@ -76,6 +75,8 @@ TODO: <UPDATE ME>
   - 5. Replace uploaded pubkey with new one, see https://github.com/kachick/dotfiles/pull/311#issuecomment-1715812324 for detail
 - How to get pubkey to upload?
   - `gpg --armor --export PUBKEY | clip.exe`
-- How to backup private key?
-  - `gpg --export-secret-subkeys --armor '9BE4016A38165CCB'`
+- How to export private key?
+  - `gpg --export-secret-subkeys --armor '9BE4016A38165CCB!' > 'pgp-sub-9BE4016A38165CCB' && age --encrypt --armor --identity "$PASSAGE_IDENTITIES_FILE" --output 'pgp-sub-9BE4016A38165CCB.age' 'pgp-sub-9BE4016A38165CCB' && rm 'pgp-sub-9BE4016A38165CCB'`
+    - Append `!` suffix
+    - Don't use pipe. I have faced errors in connecting to age...
   - `gpg --export-secret-keys --armor > gpg-private.keys.bak` # You should avoid this as much as possible. This way is including all keys.
