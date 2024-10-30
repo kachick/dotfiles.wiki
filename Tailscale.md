@@ -6,4 +6,4 @@ And visit <https://tailscale.com/kb/1063/install-nixos> to check official instru
 
 You can also check the status with `tailscale status` or visiting to <https://login.tailscale.com/admin/machines>
 
-[They doesn't recommend OSS version for macOS](https://tailscale.com/kb/1065/macos-variants), use standalone or AppStore version.
+[They doesn't recommend OSS version for macOS](https://tailscale.com/kb/1065/macos-variants), use standalone or AppStore version. (Nevertheless, The macOS setup was not easy...)
