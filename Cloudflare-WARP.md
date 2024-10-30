@@ -1,6 +1,6 @@
 # Cloudflare WARP
 
-Basically connecting when you login with GDM, and GNOME shows the status badge that will be active if you connected to WARP.
+Basically [connecting when you login with GDM](https://github.com/kachick/dotfiles/blob/24a52486f964932f35f6ed118b01f370f3f74f01/nixos/desktop/default.nix#L245-L254), and GNOME shows the status badge that will be active if you connected to WARP.
 
 If not, or if you want to disconnect, follow <https://developers.cloudflare.com/warp-client/get-started/linux/> steps
 
