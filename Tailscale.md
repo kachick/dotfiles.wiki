@@ -1,4 +1,4 @@
-Also See GH-573
+Also See [GH-573](https://github.com/kachick/dotfiles/issues/573) and the [PR](https://github.com/kachick/dotfiles/pull/898)
 
 You should check [WARP tunnel](https://github.com/kachick/dotfiles/wiki/Cloudflare-WARP) before `tailscale up`
 
