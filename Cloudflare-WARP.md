@@ -32,6 +32,7 @@ If you encounter connection problems such as [GH-749](https://github.com/kachick
 
 ```bash
 warp-cli tunnel host add plugins.dprint.dev
+warp-cli tunnel host add tailscale.com # Only this is enough for QR code auth with smartphone
 ```
 
 See [official document](https://developers.cloudflare.com/cloudflare-one/connections/connect-devices/warp/configure-warp/route-traffic/split-tunnels/) for detail.
