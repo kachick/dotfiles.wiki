@@ -8,6 +8,7 @@ So you should manually install followings.
 - [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/) # [Not yet supported](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/tools/networking/cloudflare-warp/default.nix#L103)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) # [nixpkgs has that](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/os-specific/darwin/karabiner-elements/default.nix), But a bit old and waiting https://github.com/NixOS/nixpkgs/pull/350045
 - [[Tailscale]]
+- [vscode, signal](https://github.com/kachick/dotfiles/pull/900)
 
 ## Limitations
 
