@@ -15,7 +15,7 @@ So you should manually install followings.
 - I only have x86-64 macbook pro, it is much slow in GitHub action macos-13 runner.\
   So preferring macos-15 Apple Silicon runner in several place...
 
-## Nix(home-manager) installed tools does not appear in lunchers
+## Nix(home-manager) installed tools does not appear in launchers
 
 You can find the icon in Launchpad
 
@@ -29,3 +29,7 @@ You can find the icon in Launchpad
 ## `error: the user '_nixbld1' in the group 'nixbld' does not exist`
 
 See [GH-838](https://github.com/kachick/dotfiles/issues/838)
+
+## Links
+
+* https://github.com/NixOS/nixpkgs/issues/116341
