@@ -29,6 +29,8 @@ passage git init
 1. Restore vaults
 
    ```bash
+   # If you are using GitHub private repository, use `gh auth login; gh repo clone example_org/password-store "$PASSWORD_STORE_DIR"`
+   # gh auth login will pass even if making config.yml permission error. It is written in hosts.yml
    git clone 'https://private.example.com/password-store.git' "$PASSWORD_STORE_DIR"
    git clone 'git@private.example.org:passage-store.git' "$PASSAGE_DIR"
    hx "$PASSAGE_IDENTITIES_FILE" # Make sure the editor is not enabling backup features
