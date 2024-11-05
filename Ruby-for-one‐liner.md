@@ -4,7 +4,7 @@ However I can't remember the options in this 10+ years. So noted here
 ### sed
 
 ```bash
-ruby -i -pe '$_.sub!(/^(history: .+v)\d+\.\d+\.\d+/) { "#{$1}9.9.9" }' path
+ruby -i -pe '$_.sub!(/^(history: .+v)\d+\.\d+\.\d+/) { "#{Regexp.last_match[1]}9.9.9" }' path
 ```
 
 ### Regex restrictions
