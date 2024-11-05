@@ -4,5 +4,9 @@ However I can't remember the options in this 10+ years. So noted here
 ### sed
 
 ```bash
-ruby -i -pe '$_.gsub!("1.0.0", "9.9.9")' path
+ruby -i -pe '$_.sub!(/^(history: .+v)\d+\.\d+\.\d+/) { "#{$1}9.9.9" }' articles/config.yml
 ```
+
+### Regex restrictions
+
+- <https://techracho.bpsinc.jp/hachi8833/2021_10_14/49115>
