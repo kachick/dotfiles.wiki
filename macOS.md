@@ -4,12 +4,12 @@ Several packages are missing or broken for darwin. Or the x86-64 darwin.\
 So you should manually install followings.
 
 - [vscode](https://github.com/kachick/dotfiles/pull/900)
-- [zed-editor](https://zed.dev/download) # Waiting https://github.com/NixOS/nixpkgs/pull/329653 for use via nix
+- [zed-editor](https://zed.dev/download) # [Why](https://github.com/kachick/dotfiles/pull/909#issuecomment-2453378874)
 - [Firefox](https://www.mozilla.org/ja/firefox/all/desktop-release/osx/ja/) # [Marked as bad](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/applications/networking/browsers/firefox/packages.nix#L23C7-L25)
 - [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/) # [Not yet supported](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/tools/networking/cloudflare-warp/default.nix#L103)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) # [nixpkgs has that](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/os-specific/darwin/karabiner-elements/default.nix), But a bit old and waiting https://github.com/NixOS/nixpkgs/pull/350045
 - [[Tailscale]]
-- [Maccy](https://github.com/p0deje/Maccy/releases) - [Why](https://github.com/kachick/dotfiles/pull/913/commits/488f4e0bb1cb3d14729e553b4de4e0cad346d515)
+- [Maccy](https://github.com/p0deje/Maccy/releases) # [Why](https://github.com/kachick/dotfiles/pull/913/commits/488f4e0bb1cb3d14729e553b4de4e0cad346d515)
 
 ## Limitations
 
