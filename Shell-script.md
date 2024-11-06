@@ -5,8 +5,6 @@ This is a note for me.
 
 ## test
 
-I checked with `man test` for these many times.
-
 ### file
 
 * `-e`: exists
