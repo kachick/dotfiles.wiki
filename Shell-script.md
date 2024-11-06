@@ -3,9 +3,9 @@ Aside from [🤮](https://github.com/kachick/dotfiles/issues/905), I need to wri
 This is a note for me.
 
 
-## `test` - `man test`
+## test
 
-I searched these difference many times.
+I checked with `man test` for these many times.
 
 ### file
 
@@ -22,3 +22,14 @@ I searched these difference many times.
 
 * `-n`: `non empty`
 * `-z`: `empty`
+
+## set
+
+* `-`: Enable
+* `+`: Disable
+
+* `-e`: exit with non 0
+* `-u`: exit with undefined variable
+* `-x`: print executed command
+* `-o`: # TODO
+* `pipefail`: TODO
