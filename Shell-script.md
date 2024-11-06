@@ -18,8 +18,8 @@ This is a note for me.
 
 ### string
 
-* `-n`: `non empty`
-* `-z`: `empty`
+* `-n`: non empty
+* `-z`: empty
 
 ## set
 
@@ -30,4 +30,4 @@ This is a note for me.
 * `-u`: exit with undefined variable
 * `-x`: print executed command
 * `-o`: # TODO
-* `pipefail`: TODO
+* `pipefail`: # TODO
