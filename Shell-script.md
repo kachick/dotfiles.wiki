@@ -8,7 +8,7 @@ This is a note for me.
 ### file
 
 * `-e`: exists
-* `-f`: exists & regular # What is the regular? 🤔 
+* `-f`: exists & regular # "regular" means both text and binary. In other words excluding directory, symlink and device
 * `-d`: exists & directory 
 * `-r`: exists & the user has read permission
 * `-w`: exists & the user has write permission
