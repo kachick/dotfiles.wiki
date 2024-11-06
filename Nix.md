@@ -8,3 +8,7 @@
 
 - https://nixos.wiki/wiki/Overlays#Overriding_a_version
 - https://stackoverflow.com/questions/65970915/how-can-i-override-a-package-source-in-nix
+
+## How to exclude several package from list
+
+- https://github.com/NixOS/nixpkgs/issues/32405#issuecomment-639458076
