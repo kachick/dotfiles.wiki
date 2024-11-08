@@ -5,7 +5,7 @@ So you should manually install followings.
 
 - [vscode](https://github.com/kachick/dotfiles/pull/900)
 - [zed-editor](https://zed.dev/download) # [Why](https://github.com/kachick/dotfiles/pull/909#issuecomment-2453378874)
-- [Alacritty](https://github.com/alacritty/alacritty/releases) - # [Why](https://github.com/kachick/dotfiles/commit/bde26b9eb5b5be6eef3faa41e1d6319ea6dad1d9)
+- [Alacritty](https://github.com/alacritty/alacritty/releases) - [Avoid macOS check](https://github.com/alacritty/alacritty/issues/4673#issuecomment-771291615) - # [Why](https://github.com/kachick/dotfiles/commit/bde26b9eb5b5be6eef3faa41e1d6319ea6dad1d9)
 - [Firefox](https://www.mozilla.org/ja/firefox/all/desktop-release/osx/ja/) # [Marked as bad](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/applications/networking/browsers/firefox/packages.nix#L23C7-L25)
 - [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/) # [Not yet supported](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/tools/networking/cloudflare-warp/default.nix#L103)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) # [nixpkgs has that](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/os-specific/darwin/karabiner-elements/default.nix), But a bit old and waiting https://github.com/NixOS/nixpkgs/pull/350045
