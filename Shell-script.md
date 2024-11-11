@@ -31,3 +31,12 @@ This is a note for me.
 * `-x`: print executed command
 * `-o`: # TODO
 * `pipefail`: # TODO
+
+## assign value and print to tty
+
+```console
+> dir="$(mktemp --directory | tee --append /dev/tty)"
+/tmp/tmp.y2NaKkqILD
+> echo $dir
+/tmp/tmp.y2NaKkqILD
+```
