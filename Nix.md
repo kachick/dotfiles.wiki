@@ -12,3 +12,7 @@
 ## How to exclude several package from list
 
 - https://github.com/NixOS/nixpkgs/issues/32405#issuecomment-639458076
+
+## List functions
+
+- https://github.com/NixOS/nixpkgs/blob/893e5bd84c21a86c271864e6c26944f228d1ddb1/lib/lists.nix
