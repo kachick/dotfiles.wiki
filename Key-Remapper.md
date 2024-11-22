@@ -7,10 +7,10 @@ Especially for USB, using tools like cyme helps several preparation steps.
 1. Connect the device
 2. `ls /dev/input/event*` and note the last number. It might be.  
   But make sure like `fd '^event\d+$' --absolute-path /dev/input/ | tee --append /dev/tty | xargs --max-lines=1 udevadm info --attribute-walk | grep -F 'ATTRS{name}'`
-3. Kill xremap. Running it grabs and cannot be checked with `evtest`
+3. Kill xremap. Running xremap grabs keyboard events and cannot be checked with `evtest`
 4. `evtest -- /dev/input/event17` and input before and after keys. And note them
 5. Add entry in `extraHwdb` as https://github.com/kachick/dotfiles/blob/afdab3015f16f122f90e71074c3cb7932a6603c6/nixos/hardware.nix#L11C5-L17
-6. Rebuild and reboot
+6. Rebuild and reboot. Don't use `sudo systemd-hwdb update && sudo udevadm trigger` except debugging purpose.
 
 Linux
 ---
