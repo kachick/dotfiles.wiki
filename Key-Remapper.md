@@ -1,7 +1,7 @@
 How to add new remap in NixOS
 ---
 
-Tested with USB and Bluetooth connected devices
+Tested with USB and Bluetooth connected devices.\
 Especially for USB, using tools like cyme helps several preparation steps.
 
 1. Connect the device
