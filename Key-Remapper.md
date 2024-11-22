@@ -1,3 +1,13 @@
+How to add new remap in NixOS
+---
+
+Tested with USB and Bluetooth connected devices
+Especially for USB, using tools like cyme helps several preparation steps.
+
+1. Connect the device
+2. `ls /dev/input/event*` and note the last number. It might be.  
+  But make sure like `fd '^event\d+$' --absolute-path /dev/input/ | tee --append /dev/tty | xargs --max-lines=1 udevadm info --attribute-walk | grep -F 'ATTRS{name}'`
+
 Linux
 ---
 
