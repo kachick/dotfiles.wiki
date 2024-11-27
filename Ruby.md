@@ -4,7 +4,7 @@ In Ubuntu + Nix
 
 For example https://github.com/licensee/licensee
 It requires native extension rugged. These depending C extensions are an annoy issue for using Ruby. See https://github.com/licensee/licensee/issues/66
-On the other hand, nixpkgs having licensee as a package. However it is not lates.
+On the other hand, nixpkgs having licensee as a package. However it is not the latest.
 licensee provides Dockerfile, however it is annoy to load and run for local files.
 
 So...How?
