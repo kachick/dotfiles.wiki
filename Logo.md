@@ -2,3 +2,4 @@
 * lima - 🍋‍🟩 - https://github.com/lima-vm/lima/issues/268#issuecomment-927521908
 * podman - 🦭 - https://rheb.hatenablog.com/entry/podman-in-podman
 * Go - ʕ◔ϖ◔ʔ - https://github.com/golang/go/issues/59968
+* nerdctl - d - https://github.com/containerd/nerdctl/pull/3174
