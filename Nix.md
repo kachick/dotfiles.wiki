@@ -16,3 +16,7 @@
 ## List functions
 
 - https://github.com/NixOS/nixpkgs/blob/893e5bd84c21a86c271864e6c26944f228d1ddb1/lib/lists.nix
+
+## Incremental build or partial cache for build phase
+
+- AFAIK, nothing. https://discourse.nixos.org/t/incremental-builds/9988/4?u=kachick
