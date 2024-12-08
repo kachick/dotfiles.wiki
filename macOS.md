@@ -1,4 +1,4 @@
-## Missing parts in Nix and home-manager
+## Missing parts in nixpkgs and home-manager
 
 Several packages are missing or broken for darwin. Or the x86-64 darwin.\
 So you should manually install followings.
