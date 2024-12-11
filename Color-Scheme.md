@@ -7,3 +7,5 @@ Candidates
 - Sequoia Monochrome
 - Base16 Icy Dark - https://github.com/icyphox/base16-icy-scheme
 - Base16 Oxocarbon - https://github.com/nyoom-engineering/base16-oxocarbon
+- Base16 Mountain
+- Short Giraffe
