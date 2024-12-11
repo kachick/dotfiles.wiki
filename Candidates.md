@@ -3,3 +3,4 @@
 * [git add -p](https://github.com/crate-ci/typos/issues/397#issuecomment-1005675201)
 * https://github.com/syncthing/syncthing
 * https://github.com/FiloSottile/mkcert
+* Mission Center - https://gihyo.jp/admin/serial/01/ubuntu-recipe/0842
