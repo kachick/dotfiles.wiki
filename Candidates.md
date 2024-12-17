@@ -4,3 +4,4 @@
 * https://github.com/syncthing/syncthing
 * https://github.com/FiloSottile/mkcert
 * Mission Center - https://gihyo.jp/admin/serial/01/ubuntu-recipe/0842
+* https://github.com/jtroo/kanata - https://github.com/kmonad/kmonad/issues/932#issuecomment-2545438191
