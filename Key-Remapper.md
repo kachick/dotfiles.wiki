@@ -40,5 +40,6 @@ macOS
 Cross-Platform
 ---
 
+* https://github.com/jtroo/kanata - https://github.com/kachick/dotfiles/pull/995
 * [kmonad](https://github.com/kachick/dotfiles/issues/842) # on macos, actually depends on [Karabiner-DriverKit-VirtualHIDDevice](https://github.com/kmonad/kmonad/blob/751bad81ce48557b3e2c56de36e3c6db906b752a/doc/installation.md?plain=1#L186-L192)
 * https://github.com/houmain/keymapper # on macOS, actually depends on [Karabiner-Element's](https://karabiner-elements.pqrs.org/) virtual device driver
