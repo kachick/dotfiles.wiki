@@ -3,7 +3,7 @@
 In Ubuntu + Nix
 
 For example https://github.com/licensee/licensee
-It requires native extension rugged. These depending C extensions are an annoy issue for using Ruby. See https://github.com/licensee/licensee/issues/66
+It requires native extension rugged. These depending C extensions are an annoy issue for using Ruby. See https://github.com/licensee/licensee/issues/66  
 On the other hand, nixpkgs having licensee as a package. However it is not the latest.
 licensee provides Dockerfile, however it is annoy to load and run for local files.
 
@@ -20,6 +20,20 @@ WARNING:  You don't have /home/kachick/.local/share/gem/ruby/3.3.0/bin in your P
 ```
 
 Do not giveup for against the PATH missing warning, binary is there. You can use with absolute path
+
+## Container
+
+Nix is not a perfect solution if I want to use ruby-head or use latest stable which is not yet merged in nixpkgs.    
+Using a container may cover the use-case. 
+
+https://github.com/ruby/docker-images/pkgs/container/ruby is a solution.
+
+```console
+> z ruby-ulid
+> podman run --volume "$PWD:/$(basename "$PWD")" --workdir "/$(basename "$PWD")" -it ghcr.io/ruby/ruby:master-dev-jammy
+> root@adb257ca732b:/ruby-ulid# ruby -v
+ruby 3.5.0dev (2024-12-25T11:10:18Z master 69bb296fa6) +PRISM [x86_64-linux]
+```
 
 # one‐liner
 
