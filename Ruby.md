@@ -21,7 +21,7 @@ WARNING:  You don't have /home/kachick/.local/share/gem/ruby/3.3.0/bin in your P
 
 Do not giveup for against the PATH missing warning, binary is there. You can use with absolute path
 
-## Container
+# Container
 
 Nix is not a perfect solution if I want to use ruby-head or use latest stable which is not yet merged in nixpkgs.    
 Using a container may cover the use-case. 
