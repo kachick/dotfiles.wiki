@@ -35,6 +35,8 @@ https://github.com/ruby/docker-images/pkgs/container/ruby is a solution.
 ruby 3.5.0dev (2024-12-25T11:10:18Z master 69bb296fa6) +PRISM [x86_64-linux]
 ```
 
+Setting an alias is much useful for behavior testing `alias ruby_3_4='podman run -i ghcr.io/ruby/ruby:3.4.1-jammy ruby'`
+
 # one‐liner
 
 Ruby has strong regex engine and fluent syntax. So useful for filter commands.  
