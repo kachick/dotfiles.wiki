@@ -44,6 +44,18 @@ bar
 baz
 ```
 
+# setup-ruby
+
+It has time lag for latest releases. And required to run workflow dispatch for triggering the bot.  
+So I note here how to create the diff in local.
+
+```
+nix-shell \
+  -I nixpkgs='https://github.com/NixOS/nixpkgs/archive/6c90912761c43e22b6fb000025ab96dd31c971ff.tar.gz' \
+  --packages ruby_3_3 nodejs_20 nodejs_20.pkgs.yarn \
+  --command 'ruby new-versions.rb "ruby-3.4.0,ruby-3.4.1"; ./pre-commit; ruby generate-windows-versions.rb'
+```
+
 # one‐liner
 
 Ruby has strong regex engine and fluent syntax. So useful for filter commands.  
