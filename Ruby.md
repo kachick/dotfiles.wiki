@@ -39,7 +39,7 @@ Setting an alias is much useful for behavior testing
 
 ```console
 > alias ruby_3_4='podman run -i ghcr.io/ruby/ruby:3.4.1-jammy ruby'
-> ruby -e 'puts "foo\nbar\nbaz"' | ruby_3_4 -e 'STDIN.each_line.grep(/ba/) { puts it }'
+> ruby -e 'puts "foo\nbar\nbaz"' | ruby_3_4 -e 'STDIN.grep(/ba/) { puts it }'
 bar
 baz
 ```
