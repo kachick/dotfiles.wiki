@@ -7,11 +7,6 @@ Some tips are in `**.md` and in this wiki. There are no rules.
 This repository might include old configs that I used before for backup purposes, or it is used as a fallback.\
 Current daily drivers are below.
 
-# Tools
-
-This repository might include old configs that I used before for backup purposes, or it is used as a fallback.\
-Current daily drivers are below.
-
 | Category             | Linux                | Windows                                                       | macOS                                                              |
 | -------------------- | -------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------ |
 | Package manager      | Nix                  | WinGet                                                        | Nix + [No manager](https://github.com/kachick/dotfiles/wiki/macOS) |
