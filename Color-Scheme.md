@@ -10,3 +10,4 @@ Candidates
 - Base16 iA Dark
 - Base16 Mountain
 - Short Giraffe
+- [jellybeans](https://github.com/nanotech/jellybeans.vim)
