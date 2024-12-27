@@ -12,3 +12,4 @@ Candidates
 - Short Giraffe
 - [jellybeans](https://github.com/nanotech/jellybeans.vim) - matched in ghostty
 - ForestBlue - matched in ghostty
+- Afterglow - https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Afterglow.itermcolors
