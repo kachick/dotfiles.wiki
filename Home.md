@@ -15,7 +15,7 @@ Current daily drivers are below.
 | Terminal             | Kitty                | Windows Terminal                                              | Kitty                                                              |
 | Shell                | Z shell              | Nushell                                                       | Z shell                                                            |
 | Desktop environment  | GNOME                | (builtin)                                                     | (builtin)                                                          |
-| IME                  | Mozc+Fcitx5          | Google Japanese Input                                         | Google Japanese Input                                              |
+| IME                  | Mozc + Fcitx5          | Google Japanese Input                                         | Google Japanese Input                                              |
 | Visual editor        | Zed                  | Visual Studio Code                                            | Visual Studio Code                                                 |
 | Console editor       | Helix                | Helix                                                         | Helix                                                              |
 | Virtual machines     | Lima                 | WSL2                                                          | Lima                                                               |
