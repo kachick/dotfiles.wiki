@@ -26,4 +26,4 @@ Current daily drivers are below.
 | Virtual machines     | Lima                 | WSL2                                                          | Lima                                                               |
 | Container            | Podman               | (Used in VM)                                                  | (Used in VM)                                                       |
 | Web browser          | Chrome               | Chrome                                                        | Chrome                                                             |
-| Terminal multiplexer | Zellij               | (None)                                      
+| Terminal multiplexer | Zellij               | (None)                                                        | Zellij                                                             |
