@@ -26,3 +26,5 @@ Candidates
 - https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Blazer.itermcolors
 - https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Rouge%202.itermcolors
 - https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Square.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Teerb.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/tokyonight-storm.itermcolors
