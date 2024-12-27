@@ -1,3 +1,11 @@
+Want
+---
+
+- Darker for dark background
+- No strong red
+- No red normal syntax
+- Blue, Green, Orange
+
 Candidates
 ---
 
@@ -10,6 +18,11 @@ Candidates
 - Base16 iA Dark
 - Base16 Mountain
 - Short Giraffe
-- [jellybeans](https://github.com/nanotech/jellybeans.vim) - matched in ghostty
-- ForestBlue - matched in ghostty
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Jellybeans.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/ForestBlue.itermcolors
 - Afterglow - https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Afterglow.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Atom.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Ayu%20Mirage.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Blazer.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Rouge%202.itermcolors
+- https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/master/schemes/Square.itermcolors
