@@ -11,4 +11,4 @@ Candidates
 - Base16 Mountain
 - Short Giraffe
 - [jellybeans](https://github.com/nanotech/jellybeans.vim) - matched in ghostty
-- Forest Blue - matched in ghostty
+- ForestBlue - matched in ghostty
