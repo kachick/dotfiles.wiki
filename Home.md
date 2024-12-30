@@ -12,7 +12,7 @@ Current daily drivers are below.
 | Package manager      | Nix                  | WinGet                                                        | Nix + [No manager](https://github.com/kachick/dotfiles/wiki/macOS) |
 | Dotfiles manager     | NixOS + home-manager | [homemade](https://github.com/kachick/dotfiles/tree/main/cmd) | home-manager                                                       |
 | Keyboard remapper    | kanata + udev        | kanata                                                        | Karabiner-Elements                                                 |
-| Terminal             | Kitty                | Windows Terminal                                              | Ghostty                                                              |
+| Terminal             | Ghostty                | Windows Terminal                                              | Ghostty                                                              |
 | Shell                | Z shell              | Nushell                                                       | Z shell                                                            |
 | Desktop environment  | GNOME                | (builtin)                                                     | (builtin)                                                          |
 | IME                  | Mozc + Fcitx5          | Google Japanese Input                                         | Google Japanese Input                                              |
