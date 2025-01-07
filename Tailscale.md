@@ -21,4 +21,11 @@ sudo tailscale up
 
 ## SSH
 
-`tailscale ssh the_host` and `ssh the_host.tailscale.example.net`
+`tailscale ssh the_host` and `ssh the_host.tailscale.example.net` mighte be blocked with `unix_listener: path ... too long for Unix domain socket`. Even if [adjusted the controlPath](https://github.com/kachick/dotfiles/commit/e35ad267ce94de35fa9e6dda65334f8e44fb59a6#diff-ee624d00c6383a42a350bbd5123c99fd81fe92ce138f709a56e4365f667fbd7cR61-R65).
+If then, use IP address for it.
+
+```bash
+touch ~/.ssh/known_hosts.local
+ssh-keyscan the_ip >> ~/.ssh/known_hosts.local
+ssh the_ip
+```
