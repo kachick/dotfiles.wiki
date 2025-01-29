@@ -4,4 +4,5 @@
 * https://github.com/syncthing/syncthing
 * https://github.com/FiloSottile/mkcert
 * https://github.com/raviqqe/schemat/tree/main
+* https://github.com/VirusTotal/yara-x
 * https://github.com/coteditor/CotEditor
