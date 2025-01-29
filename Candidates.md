@@ -7,3 +7,4 @@
 * https://github.com/VirusTotal/yara-x
 * https://github.com/coteditor/CotEditor
 * sed -> sd -> https://github.com/alexpovel/srgn, https://github.com/thomasschafer/scooter, https://github.com/ms-jpq/sad
+* [different zsh completion for each nix  repository](https://hiroqn.hatenablog.com/entry/2022/04/03/191131)
