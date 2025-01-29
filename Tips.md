@@ -12,7 +12,7 @@ https://unix.stackexchange.com/questions/59537/display-the-function-body-in-bash
 
 Remove the broken line. What is the broken? With your feeling...!
 
-```bash
+```zsh
 cp "$HISTFILE" "$(mktemp --directory zsh-history-backup.XXXX)"
 hx "$HISTFILE" "+$(<"$HISTFILE" wc --lines)"
 ```
