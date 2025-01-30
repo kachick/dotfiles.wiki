@@ -40,3 +40,10 @@ This is a note for me.
 > echo $dir
 /tmp/tmp.y2NaKkqILD
 ```
+
+## How to delegate multiline string to another command
+
+https://stackoverflow.com/a/28090709
+
+https://github.com/kachick/dotfiles/pull/1063/files#diff-0f761dec41f629bec1988e89fea47b068a4274580b5e4d80baeb47d45007cc54R7
+https://github.com/kachick/dotfiles/blob/beabf65a88671770b85029b71450fabee5c9868b/pkgs/git-log-fzf/git-log-fzf.bash#L28
