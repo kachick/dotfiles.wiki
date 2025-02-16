@@ -11,7 +11,7 @@ So you should manually install followings.
 - [cloudflare-warp](https://developers.cloudflare.com/warp-client/get-started/macos/) # [Not yet supported](https://github.com/NixOS/nixpkgs/blob/8313681497f389430de39bdc5b60e20f4ce1895b/pkgs/tools/networking/cloudflare-warp/default.nix#L103)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) # [nixpkgs has that](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/os-specific/darwin/karabiner-elements/default.nix), But a bit old and waiting https://github.com/NixOS/nixpkgs/pull/350045
 - [[Tailscale]]
-- [Maccy](https://github.com/p0deje/Maccy/releases) # [Why](https://github.com/kachick/dotfiles/pull/913/commits/488f4e0bb1cb3d14729e553b4de4e0cad346d515)
+- [Maccy](https://github.com/p0deje/Maccy/releases) # [Why](https://github.com/kachick/dotfiles/pull/913/commits/488f4e0bb1cb3d14729e553b4de4e0cad346d515). It is [merged in upstream](https://github.com/NixOS/nixpkgs/pull/365215), however I want to avoid unstable channel especially for darwin
 
 ## Limitations
 
