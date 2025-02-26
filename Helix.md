@@ -18,7 +18,7 @@ List mandatory here
 - `d` # Cut(Not only for Delete, override yanked) current selection. `c` will be insert mode after deletion
 - `Ctrl+w` # Window mode, `v` - vsplit, `s` - hsplit, `q` - close the window # Not "pane"
 - `Ctrl+c` # Comment-in/out toggle
-- `C` # Multiple cursors. Make 1 cursor again with **`,`** 
+- `C(Shift+c)` # Multiple cursors. Make 1 cursor again with **`,`**. Use this feature if you want `矩形選択`
 - `3x Alt-s &` # Align table in the selected 3 lines (& is the align, but require Alt-s for multi cursors) 
 
 Search
