@@ -8,3 +8,4 @@
 * https://github.com/coteditor/CotEditor
 * [different zsh completion for each nix  repository](https://hiroqn.hatenablog.com/entry/2022/04/03/191131)
 * Use https://github.com/helix-editor/helix/issues/3134#issuecomment-2686607934 
+* https://github.com/numtide/system-manager
