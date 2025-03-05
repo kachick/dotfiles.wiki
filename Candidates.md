@@ -10,3 +10,4 @@
 * Use https://github.com/helix-editor/helix/issues/3134#issuecomment-2686607934 
 * https://github.com/numtide/system-manager
 * [`systemd-analyze verify`](https://github.com/systemd/systemd/issues/18887#issuecomment-791477781)
+* k9s => https://github.com/kdash-rs/kdash
