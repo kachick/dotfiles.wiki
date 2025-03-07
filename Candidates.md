@@ -1,9 +1,7 @@
 * [git add -p](https://github.com/crate-ci/typos/issues/397#issuecomment-1005675201)
 * https://github.com/syncthing/syncthing
 * https://github.com/FiloSottile/mkcert
-* https://github.com/coteditor/CotEditor
 * [different zsh completion for each nix  repository](https://hiroqn.hatenablog.com/entry/2022/04/03/191131)
-* Use https://github.com/helix-editor/helix/issues/3134#issuecomment-2686607934 
 * https://github.com/numtide/system-manager
 * [`systemd-analyze verify`](https://github.com/systemd/systemd/issues/18887#issuecomment-791477781)
 * k9s => https://github.com/kdash-rs/kdash
