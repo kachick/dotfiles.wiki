@@ -1,8 +1,6 @@
 * [git add -p](https://github.com/crate-ci/typos/issues/397#issuecomment-1005675201)
 * https://github.com/syncthing/syncthing
 * https://github.com/FiloSottile/mkcert
-* https://github.com/raviqqe/schemat/tree/main
-* https://github.com/VirusTotal/yara-x
 * https://github.com/coteditor/CotEditor
 * [different zsh completion for each nix  repository](https://hiroqn.hatenablog.com/entry/2022/04/03/191131)
 * Use https://github.com/helix-editor/helix/issues/3134#issuecomment-2686607934 
