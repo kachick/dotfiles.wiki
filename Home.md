@@ -18,7 +18,7 @@ Current daily drivers are below.
 | IME                  | Mozc + Fcitx5          | Google Japanese Input                                         | Google Japanese Input                                              |
 | Visual editor        | Visual Studio Code + Zed                  | Visual Studio Code                                            | Visual Studio Code                                                 |
 | Console editor       | Helix                | Helix                                                         | Helix                                                              |
-| Virtual machines     | Lima                 | WSL2                                                          | Lima                                                               |
+| Virtual machines     | Lima + quickemu                | WSL2                                                          | Lima                                                               |
 | Container            | Podman               | (Used in VM)                                                  | (Used in VM)                                                       |
 | Web browser          | Chrome               | Chrome                                                        | Chrome                                                             |
 | Terminal multiplexer | Zellij               | (None)                                                        | Zellij                                                             |
