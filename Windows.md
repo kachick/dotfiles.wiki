@@ -10,6 +10,36 @@ Checking with actual Microsoft Defender in GitHub Action is a hard task. See GH-
 
 ## WinGet
 
+### How to avoid winget for several packages?
+
+I often intentionally avoid to use winget for some packages.
+
+For example `Cloudflare.Warp`.
+
+- https://github.com/kachick/dotfiles/commit/3c253ff19c5f7caaf5ec421f78b246d2d1999cda
+- https://github.com/microsoft/winget-pkgs/pull/231884#discussion_r1969248410
+- https://github.com/microsoft/winget-pkgs/pull/236466#discussion_r1988357454
+
+However just uninstalling from winget-cli does not completely avoid it, it still appears in `winget update` even if installed without winget
+
+```console
+> winget update --all
+名前            ID              バージョン 利用可能     ソース
+--------------------------------------------------------------
+Cloudflare WARP Cloudflare.Warp 25.1.861.0 2025.1.861.0 winget
+1 アップグレードを利用できます。
+```
+
+If then, I should avoid for each package with `pin` subcommand
+
+```console
+> winget pin add Cloudflare.Warp
+> winget update --all
+入力条件に一致するインストール済みのパッケージが見つかりませんでした。
+1 個のパッケージには、アップグレードを止めるピンがあります。'winget pin' コマンドを使用してピンを表示および編集します。--include-pinned 引数を使用すると、より多くの結果が表示される場合があります。
+11 個のパッケージのバージョン番号を判別できません。すべての結果を表示するには、--include-unknown を使用してください。
+```
+
 ### How to export winget list?
 
 ```pwsh
