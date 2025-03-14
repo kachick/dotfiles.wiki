@@ -4,13 +4,7 @@ gurk-rs
 - `alt+enter`: Toggle multi-line mode
 - `F1`: Display keybindings
 
-Pop-Shell
----
-
-- Super+o : Orient
-- Super+g : toGgle tiling/floating  
-
-Spotify
+Spotify (PWA)
 ---
 
 - `Ctrl+./`: List keys
