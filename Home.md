@@ -15,7 +15,7 @@ Current daily drivers are below.
 | Terminal             | Ghostty                | Windows Terminal                                              | Ghostty                                                              |
 | Shell                | Z shell              | Nushell                                                       | Z shell                                                            |
 | Desktop environment  | GNOME                | (builtin)                                                     | (builtin)                                                          |
-| IME                  | Mozc + Fcitx5          | Google Japanese Input                                         | Google Japanese Input                                              |
+| IME                  | Mozc + [IBus](https://github.com/kachick/dotfiles/commit/0763b6b2718a9f15d3765064546e077cac70ce82)          | Google Japanese Input                                         | Google Japanese Input                                              |
 | Visual editor        | Visual Studio Code + Zed                  | Visual Studio Code                                            | Visual Studio Code                                                 |
 | Console editor       | Helix                | Helix                                                         | Helix                                                              |
 | Virtual machines     | Lima + Quickemu                | WSL2                                                          | Lima                                                               |
