@@ -20,3 +20,13 @@
 ## Incremental build or partial cache for build phase
 
 - AFAIK, nothing. https://discourse.nixos.org/t/incremental-builds/9988/4?u=kachick
+
+## How to get src path in packaging definition
+
+```nix
+"${src}"
+```
+
+```bash
+$NIX_BUILD_TOP/$sourceRoot
+```
