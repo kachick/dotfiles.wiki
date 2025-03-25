@@ -8,3 +8,4 @@
 * https://github.com/NixOS/nixpkgs/issues/259770#event-16501792372 since nixos-25.05
 * https://github.com/helix-editor/helix/issues/3134#issuecomment-2686607934 since nixos-25.05
 * https://github.com/Mic92/nix-fast-build
+* https://github.com/home-sweet-gnome/dash-to-panel
