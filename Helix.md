@@ -32,11 +32,11 @@ Movement
 
 `g` is the prefix and displays helper window.   
  
-gNg => go to the Nth line
-gg => Start of file # Same as g1g
-ge => end of file
-gh => head of line
-gl => end of line
+- gNg # go to the Nth line
+- gg # Start of file # Same as g1g
+- ge # end of file
+- gh # head of line
+- gl # end of line
 
 Home/End key works like gh and gl, it is better because of working in both NORMAL and INSERT mode.
 
