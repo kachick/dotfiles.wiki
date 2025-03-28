@@ -2,6 +2,14 @@
 
 Some tips are in `**.md` and in this wiki. There are no rules.
 
+## How to read this content from terminal?
+
+```bash
+cha https://raw.githubusercontent.com/wiki/kachick/dotfiles/Helix.md
+```
+
+ref: https://gist.github.com/nnja/9136152c163091614e70defcf3753d06
+
 ## Tools
 
 This repository might include old configs that I used before for backup purposes, or it is used as a fallback.\
