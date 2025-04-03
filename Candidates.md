@@ -11,3 +11,4 @@
 * https://github.com/home-sweet-gnome/dash-to-panel
 * https://github.com/uim/uim - https://wiki.archlinux.jp/index.php/Uim_%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%82%92%E5%85%A5%E5%8A%9B
 * https://fuwa.dev/posts/yubikey/
+* https://fzakaria.com/2025/04/02/nix-that-looks-like-bazel
