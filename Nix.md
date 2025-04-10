@@ -40,3 +40,7 @@ echo 'use flake' > .envrc
 ```
 
 However nixd is only appears in devcontainer for now, so manually remove the entry or inject it in devshell
+
+```bash
+nix-shell --packages nixd --command zsh
+```
