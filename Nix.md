@@ -36,7 +36,7 @@ So I enable direnv for the purpose with putting following files.
 
 ```bash
 echo 'use flake' > .envrc
-<.devcontainer/devcontainer.json | nu --stdin --commands 'from json | to json' | jq '.customizations.vscode.settings' > .vscode/settings.json > .vscode/settings.json
+<.devcontainer/devcontainer.json | nu --stdin --commands 'from json | to json' | jq '.customizations.vscode.settings' > .vscode/settings.json
 ```
 
 However nixd is only appears in devcontainer for now, so manually remove the entry or inject it in devshell
