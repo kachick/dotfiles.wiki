@@ -36,6 +36,7 @@ So I enable direnv for the purpose with putting following files.
 
 ```bash
 echo 'use flake' > .envrc
+mkdir -p .vscode
 <.devcontainer/devcontainer.json | nu --stdin --commands 'from json | to json' | jq '.customizations.vscode.settings' > .vscode/settings.json
 ```
 
