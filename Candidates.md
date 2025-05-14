@@ -15,3 +15,4 @@
 * https://github.com/runfinch/finch
 * https://lists.gnu.org/archive/html/info-gnu/2024-11/msg00004.html
 * https://hurl.dev/
+* dbeaver
