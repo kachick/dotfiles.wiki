@@ -17,3 +17,4 @@
 * https://hurl.dev/
 * dbeaver
 * https://github.com/YaLTeR/niri/
+* https://release.gnome.org/48/
