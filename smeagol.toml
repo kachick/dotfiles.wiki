@@ -1,0 +1,2 @@
+# NOTE: Require to complete `git commit` for testing the changed behavior, or use --fs for that purpose
+index-page = "Home"
