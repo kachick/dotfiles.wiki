@@ -20,6 +20,9 @@ Change directory
 
 * alt-c
 * `zi`
+* `cdrepo`
+* `cdtemp`
+* `cdnix $exe`
 
 Replace text
 ---
