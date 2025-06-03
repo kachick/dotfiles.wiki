@@ -34,9 +34,7 @@ Inspect Env
 
 * `envs`
 
-Git
+Lightweight git log
 ---
 
-* ctrl-g-?: fzf-git-sh bindigns
-* `git lf`: log walker. Keeping fast for large repositories such as nixpkgs
-* `git all`: Refresh and prepare current repository
+* `git lf`
