@@ -45,3 +45,7 @@ However nixd is only appears in devcontainer for now, so manually remove the ent
 ```bash
 nix-shell --packages nixd --command zsh
 ```
+
+### Tips in nixpkgs
+
+- ` desktop-file-edit` https://github.com/NixOS/nixpkgs/pull/413657/files#r2132255008
