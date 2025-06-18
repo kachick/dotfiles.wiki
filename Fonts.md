@@ -35,3 +35,4 @@ Bitmap fonts
 
 * https://github.com/NixOS/nixpkgs/pull/210205
 * https://github.com/NixOS/nixpkgs/pull/222236
+* https://github.com/NixOS/nixpkgs/blob/d59e35adb19947a7584738398928a6d9f5755a23/nixos/modules/config/console.nix#L53-L68
