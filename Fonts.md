@@ -30,3 +30,8 @@ In some fonts, `"editor.fontLigatures": "'zero'"` toggles the slashed zero or no
 1. Click `Install` button
 </detail>
 
+Bitmap fonts
+---
+
+* https://github.com/NixOS/nixpkgs/pull/210205
+* https://github.com/NixOS/nixpkgs/pull/222236
