@@ -35,3 +35,7 @@ This can be shown in `powerprofilesctl`
   power-saver:
     CpuDriver:  amd_pstate
 ```
+
+## How to determine the icon lookup?
+
+https://specifications.freedesktop.org/icon-theme-spec/latest/#icon_lookup
