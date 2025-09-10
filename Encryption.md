@@ -113,3 +113,9 @@ TODO: <UPDATE ME>
     - Append `!` suffix
     - Don't use pipe. I have faced errors in connecting to age...
   - `gpg --export-secret-keys --armor > gpg-private.keys.bak` # You should avoid this as much as possible. This way is including all keys.
+
+## Extend the expire of both main[(S)C] and sub keys
+
+```bash
+gpg --quick-set-expire 'FINGERPRINT' 2y '*'
+```
