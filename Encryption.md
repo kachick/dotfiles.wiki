@@ -117,5 +117,6 @@ TODO: <UPDATE ME>
 ## Extend the expire of both main[(S)C] and sub keys
 
 ```bash
-gpg --quick-set-expire 'FINGERPRINT' 2y '*'
+gpg --quick-set-expire 'FINGERPRINT-MAIN-C' 2y '*'
+gpg --armor --export --export-options export-minimal 'FINGERPRINT-SUB-S' # Upload to Git hosting services
 ```
