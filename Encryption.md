@@ -64,6 +64,22 @@ passage git init
 
 # FAQ
 
+## How to modify flags in existing keys
+
+* gpg: `change-usage`: https://security.stackexchange.com/a/206766
+* sq: No options for now. 
+    - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/37
+    - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/208
+
+
+
+## Extend the expire of both main[(S)C] and sub keys
+
+```bash
+gpg --quick-set-expire 'FINGERPRINT-MAIN-C' 2y '*'
+gpg --armor --export --export-options export-minimal 'FINGERPRINT-SUB-S' # Upload to Git hosting services
+```
+
 ## Why sequoia-sq and gpg
 
 See [GH-830](https://github.com/kachick/dotfiles/issues/830)  
@@ -115,9 +131,5 @@ TODO: <UPDATE ME>
     - Don't use pipe. I have faced errors in connecting to age...
   - `gpg --export-secret-keys --armor > gpg-private.keys.bak` # You should avoid this as much as possible. This way is including all keys.
 
-## Extend the expire of both main[(S)C] and sub keys
 
-```bash
-gpg --quick-set-expire 'FINGERPRINT-MAIN-C' 2y '*'
-gpg --armor --export --export-options export-minimal 'FINGERPRINT-SUB-S' # Upload to Git hosting services
-```
+
