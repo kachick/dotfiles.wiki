@@ -68,7 +68,8 @@ passage git init
 
 See [GH-830](https://github.com/kachick/dotfiles/issues/830)  
 
-I prefer gpg-sq for the alt, however it does not support much of features. So basically you still need gpg for now. 
+I prefer gpg-sq for the alt, however it and the wrappers do not support much of features likely edit and agents.
+Therefore basically you also still need gpg for now. 
 
 If you faced to decrypt error with gpg-sq, check it with `sq decrypt`. It displays error details.  
 For example, `1: AEAD Encrypted Data Packet v1 is not considered secure`  
