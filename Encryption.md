@@ -71,7 +71,9 @@ passage git init
     - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/37
     - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/208
 
+## How to modify comments in existing keys
 
+* No. `gpg --edit-key`, `uid n`, `notation` is another feature.
 
 ## Extend the expire of both main[(S)C] and sub keys
 
