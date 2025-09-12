@@ -126,7 +126,7 @@ TODO: <UPDATE ME>
   - 4. `save`
   - 5. Replace uploaded pubkey with new one, see https://github.com/kachick/dotfiles/pull/311#issuecomment-1715812324 for detail
 - How to get pubkey to upload?
-  - `gpg --armor --export PUBKEY | clip.exe`
+  - `gpg --armor --export --export-options export-minimal | wl-copy` # If only 1 pair of keys in your keyring
 - How to export private key?
   - `gpg --export-secret-subkeys --armor "${PGP_SUB_E_ID}\!" > "pgp-sub-${PGP_SUB_E_ID}" && age --encrypt --armor --identity "$PASSAGE_IDENTITIES_FILE" --output "pgp-sub-${PGP_SUB_E_ID}.age" "pgp-sub-${PGP_SUB_E_ID}" && rm "pgp-sub-${PGP_SUB_E_ID}"`
     - Append `!` suffix
