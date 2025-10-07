@@ -31,7 +31,9 @@ WARP uses exact match by default. Don't forget to clarify wildcard for [domains]
 
 ```bash
 warp-cli tunnel host add '*.github.com' # Avoid API rate limit
-warp-cli tunnel host add plugins.dprint.dev
+warp-cli tunnel host add '*.TAILNET.ts.net'
+warp-cli tunnel host add '*.local' # Unnecessary?
+warp-cli tunnel host add plugins.dprint.dev # GH-749
 warp-cli tunnel host add tailscale.com # Only this is enough for QR code auth with smartphone
 ```
 
