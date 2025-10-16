@@ -15,8 +15,7 @@ So you should manually install followings.
 
 ## Limitations
 
-- I only have x86-64 macbook pro, it is much slow in GitHub action macos-13 runner.\
-  So preferring macos-15 Apple Silicon runner in several place...
+- I only have x86-64 macbook pro, the suitable macos-15-intel GitHub-hosted runner is much slow.
 
 ## Nix(home-manager) installed tools does not appear in launchers
 
