@@ -21,12 +21,12 @@ Current daily drivers are below.
 | Dotfiles manager     | NixOS + home-manager | [homemade](https://github.com/kachick/dotfiles/tree/main/cmd) | home-manager                                                       |
 | Keyboard remapper    | kanata + udev        | kanata                                                        | Karabiner-Elements                                                 |
 | Terminal             | Ghostty                | Windows Terminal                                              | Ghostty                                                              |
-| Shell                | Z shell              | Nushell                                                       | Z shell                                                            |
+| Shell                | Z shell              | Nushell + PowerShell                                                       | Z shell                                                            |
 | Desktop environment  | GNOME                | (builtin)                                                     | (builtin)                                                          |
 | IME                  | Mozc + [IBus](https://github.com/kachick/dotfiles/commit/0763b6b2718a9f15d3765064546e077cac70ce82)          | Google Japanese Input                                         | Google Japanese Input                                              |
 | Visual editor        | Visual Studio Code + Zed                  | Visual Studio Code                                            | Visual Studio Code                                                 |
-| Console editor       | Helix                | Helix                                                         | Helix                                                              |
-| Virtual machines     | Lima + Quickemu                | WSL2                                                          | Lima                                                               |
+| Console editor       | Helix                | Helix+msedit                                                         | Helix                                                              |
+| Virtual machines     | Lima                | WSL2                                                          | Lima                                                               |
 | Container            | Podman               | (Used in VM)                                                  | (Used in VM)                                                       |
 | Web browser          | Chrome               | Chrome                                                        | Chrome                                                             |
 | Terminal multiplexer | Zellij               | (None)                                                        | Zellij                                                             |
