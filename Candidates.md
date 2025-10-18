@@ -20,3 +20,4 @@
 * https://release.gnome.org/48/
 * Cockpit - https://github.com/NixOS/nixpkgs/issues/38161
 * https://github.com/automatisch/automatisch
+* https://github.com/JFryy/systemd-lsp
