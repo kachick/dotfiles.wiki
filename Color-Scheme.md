@@ -10,6 +10,7 @@ Candidates
 ---
 
 - iceberg
+- https://github.com/bswinnerton/base16-zed/blob/4c8147de896707dc3bb28b2897b4902d3a3d430d/themes/base16-sandcastle.json#L7
 - Nord
 - [Blueberry Dark Theme](https://github.com/peymanslh/vscode-blueberry-dark-theme) => [Forked for better brackets](https://github.com/kachick/vscode-blueberry-brackets-dark-theme)
 - Sequoia Monochrome
