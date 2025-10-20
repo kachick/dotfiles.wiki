@@ -14,6 +14,7 @@ Candidates
 - Everforest Hard
 - Base16 Dark Ashes
 - OneDark
+- https://github.com/tinted-theming/schemes/blob/317a5e10c35825a6c905d912e480dfe8e71c7559/base16/qualia.yaml#L2
 - Nord
 - [Blueberry Dark Theme](https://github.com/peymanslh/vscode-blueberry-dark-theme) => [Forked for better brackets](https://github.com/kachick/vscode-blueberry-brackets-dark-theme)
 - Sequoia Monochrome
