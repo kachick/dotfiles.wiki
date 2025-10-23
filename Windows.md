@@ -10,6 +10,12 @@ Checking with actual Microsoft Defender in GitHub Action is a hard task. See GH-
 
 ## WinGet
 
+### Daily updates
+
+```pwsh
+winget update --all --accept-package-agreements --accept-source-agreements
+```
+
 ### How to avoid winget for several packages?
 
 I often intentionally avoid to use winget for some packages.
