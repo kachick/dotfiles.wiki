@@ -21,3 +21,4 @@
 * Cockpit - https://github.com/NixOS/nixpkgs/issues/38161
 * https://github.com/automatisch/automatisch
 * https://github.com/JFryy/systemd-lsp
+* https://github.com/supabase-community/postgres-language-server
