@@ -22,3 +22,4 @@
 * https://github.com/automatisch/automatisch
 * https://github.com/JFryy/systemd-lsp
 * https://github.com/supabase-community/postgres-language-server
+* IME: https://github.com/7ka-Hiira/hazkey
