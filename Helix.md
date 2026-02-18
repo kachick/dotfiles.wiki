@@ -42,11 +42,6 @@ Movement
 
 Home/End key works like gh and gl, it is better because of working in both NORMAL and INSERT mode.
 
-Don't
----
-
-- [Select always be yank](https://github.com/helix-editor/helix/discussions/6351#discussioncomment-5350905) 
-
 Restrictions
 ---
 
