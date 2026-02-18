@@ -27,6 +27,7 @@ Search
 
 - `Space + f` - fzf like filename picker
 - `Space + /` - ripgrep like global search
+- `Space + '` - Previous picker
 
 Movement
 ---
