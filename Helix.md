@@ -12,8 +12,6 @@ List mandatory here
 - `x` # Select current line. `xx` and `2x` means same.
 - `s` # After selected, `s` matches multiple as find
 - `w`, `e`, `b` # Select and move around current words
-- `g d` # Goto Definition. Usable since [enabling LSP](https://github.com/kachick/dotfiles/pull/745)
-- `g n`, `g p`: Goto mode of bn, bp (buffer move)
 - `y`, `p` # Copy(Yank) and Paste. `Space y` `Space p` will copy to clipboard
 - `u` # undo, and `U` means redo vice versa  
 - `d` # Cut(Not only for Delete, override yanked) current selection. `c` will be insert mode after deletion
@@ -32,8 +30,10 @@ Search
 Movement
 ---
 
-`g` is the prefix and displays helper window.   
+`g` is the prefix and displays helper window. (g=Go)
  
+- gd # Definition. Usable since [enabling LSP](https://github.com/kachick/dotfiles/pull/745)
+- gn, gp: Like bn, bp (buffer move)
 - gNg # go to the Nth line
 - gg # Start of file # Same as g1g
 - ge # end of file
