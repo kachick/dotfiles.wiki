@@ -13,6 +13,7 @@ List mandatory here
 - `s` # After selected, `s` matches multiple as find
 - `w`, `e`, `b` # Select and move around current words
 - `g d` # Goto Definition. Usable since [enabling LSP](https://github.com/kachick/dotfiles/pull/745)
+- `g n`, `g p`: Goto mode of bn, bp (buffer move)
 - `y`, `p` # Copy(Yank) and Paste. `Space y` `Space p` will copy to clipboard
 - `u` # undo, and `U` means redo vice versa  
 - `d` # Cut(Not only for Delete, override yanked) current selection. `c` will be insert mode after deletion
