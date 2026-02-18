@@ -42,11 +42,6 @@ Movement
 
 Home/End key works like gh and gl, it is better because of working in both NORMAL and INSERT mode.
 
-Bulk Edit
----
-
-https://github.com/kachick/dotfiles/commit/c7121ac6526d0a3e7d637fad2628aa3cc98cb91a
-
 Don't
 ---
 
