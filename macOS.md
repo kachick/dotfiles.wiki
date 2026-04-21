@@ -1,3 +1,10 @@
+## Binary cache or the substituters cannot be used
+
+When you correctly installed /etc/nix/nix.conf and /etc/nix/nix.custom.conf by new installer.\
+It often ignores substituters and `--accept-flake-config`.\
+If then, check the entry of `trusted-settings.json`.\
+Remove [~/.local/share/nix/trusted-settings.json](https://github.com/NixOS/nix/issues/9643) and retry.
+
 ## Missing parts in nixpkgs and home-manager
 
 Several packages are missing or broken for darwin. Or the x86-64 darwin.\
