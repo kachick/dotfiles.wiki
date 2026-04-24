@@ -24,3 +24,4 @@
 * https://github.com/supabase-community/postgres-language-server
 * IME: https://github.com/7ka-Hiira/hazkey or https://github.com/akaza-im/akaza
 * https://github.com/subframe7536/maple-font
+* https://github.com/Mic92/nixos-shell
