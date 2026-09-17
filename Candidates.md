@@ -25,3 +25,8 @@
 * IME: https://github.com/7ka-Hiira/hazkey or https://github.com/akaza-im/akaza
 * https://github.com/subframe7536/maple-font
 * https://github.com/Mic92/nixos-shell
+* https://github.com/perber/leafwiki
+* https://github.com/jetkvm/kvm
+* https://github.com/vercel-labs/portless
+* https://github.com/google/osv-scanner
+* https://words.filippo.io/passkey-encryption/
