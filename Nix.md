@@ -28,24 +28,3 @@
 ```bash
 $NIX_BUILD_TOP/$sourceRoot
 ```
-
-## How to edit nixpkgs
-
-They put flake.nix with minimum packages. And .gitignores clarified`.vscode` and `.envrc`.  
-So I enable direnv for the purpose with putting following files.
-
-```bash
-echo 'use flake' > .envrc
-mkdir -p .vscode
-<.devcontainer/devcontainer.json | nu --stdin --commands 'from json | to json' | jq '.customizations.vscode.settings' > .vscode/settings.json
-```
-
-However nixd is only appears in devcontainer for now, so manually remove the entry or inject it in devshell
-
-```bash
-nix-shell --packages nixd --command zsh
-```
-
-### Tips in nixpkgs
-
-- ` desktop-file-edit` https://github.com/NixOS/nixpkgs/pull/413657/files#r2132255008
