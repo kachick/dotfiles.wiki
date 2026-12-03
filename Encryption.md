@@ -16,11 +16,11 @@ It should be same as `pass init [gpg-id] # content of $PASSWORD_STORE_DIR/.gpg-i
 ```bash
 gopass init "$PGP_SUB_E_ID"
 
-age-keygen | age --passphrase --armor > "$PASSAGE_IDENTITIES_FILE"
+age-keygen -pq | age --passphrase --armor > "$PASSAGE_IDENTITIES_FILE"
 age --decrypt "$PASSAGE_IDENTITIES_FILE" | age-keygen -y > "$PASSAGE_RECIPIENTS_FILE"
 mkdir -p "$PASSAGE_DIR"
 passage git init
-<~/.ssh/id_ed25519 passage insert --multiline ssh
+<~/.ssh/id_mldsa44_ed25519 passage insert --multiline ssh
 <"$(rclone config file | tail -1)" passage insert --multiline rclone
 ```
 
@@ -32,7 +32,7 @@ passage git init
    # If you are using GitHub private repository, use `gh auth login; gh repo clone example_org/password-store "$PASSWORD_STORE_DIR"`
    # gh auth login will pass even if making config.yml permission error. It is written in hosts.yml
    git clone 'https://private.example.com/password-store.git' "$PASSWORD_STORE_DIR"
-   git clone 'git@private.example.org:passage-store.git' "$PASSAGE_DIR"
+   git clone 'https://private.example.org/passage-store.git' "$PASSAGE_DIR"
    hx "$PASSAGE_IDENTITIES_FILE" # Make sure the editor is not enabling backup features
 
    # Don't include this in passage store to avoid circular references
@@ -44,9 +44,9 @@ passage git init
 1. Load minimum secrets from the vaults
 
    ```bash
-   passage show 'ssh' > ~/.ssh/id_ed25519
-   chmod 400 ~/.ssh/id_ed25519
-   ssh-add ~/.ssh/id_ed25519
+   passage show 'ssh' > ~/.ssh/id_mldsa44_ed25519
+   chmod 400 ~/.ssh/id_mldsa44_ed25519
+   ssh-add ~/.ssh/id_mldsa44_ed25519
 
    rclone config touch
    passage show 'rclone' > "$(rclone config file | tail -1)"
