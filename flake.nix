@@ -13,7 +13,15 @@
       forAllSystems = lib.genAttrs lib.systems.flakeExposed;
     in
     {
-      formatter = forAllSystems (system: nixpkgs.legacyPackages.${system}.nixfmt-tree);
+      formatter = forAllSystems (
+        system:
+        let
+          pkgs = nixpkgs.legacyPackages.${system};
+        in
+        pkgs.writeShellScriptBin "dprint-fmt" ''
+          exec "${pkgs.lib.getExe pkgs.dprint}" fmt "$@"
+        ''
+      );
       devShells = forAllSystems (
         system:
         let
@@ -21,8 +29,9 @@
         in
         {
           default = pkgs.mkShellNoCC {
-            # Correct nixd inlay hints
-            env.NIX_PATH = "nixpkgs=${nixpkgs.outPath}";
+            # Correct pkgs versions in the nixd inlay hints.
+            # Use the flake input store path instead of pkgs.path (a path value) to avoid re-copying nixpkgs into the store.
+            env.NIX_PATH = "nixpkgs=${nixpkgs}";
 
             buildInputs = (
               with pkgs;
@@ -30,11 +39,11 @@
                 # https://github.com/NixOS/nix/issues/730#issuecomment-162323824
                 bashInteractive
                 findutils # xargs
-                nixfmt-rfc-style
                 nixd
                 go-task
 
                 dprint
+                rumdl
                 typos
 
                 smeagol # https://github.com/NixOS/nixpkgs/pull/399974

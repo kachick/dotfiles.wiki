@@ -1,0 +1,17 @@
+[global]
+disable = [
+  "MD013",
+  # GitHub Wiki renders the page title as H1 from the filename.
+  "MD041",
+]
+
+exclude = [
+  ".git",
+  ".github",
+  "node_modules",
+  "vendor",
+  "dist",
+  "build",
+]
+
+respect_gitignore = true
