@@ -35,4 +35,3 @@ However you can detect it by
 May 20 12:54:43 algae hm-activate-kachick[4310]: Existing file '/home/kachick/.config/xdg-terminals.list.backup' would be clobbered by backing up '/home/kachick/.config/xdg-terminals.list'
 May 20 12:54:11 algae hm-activate-kachick[1355]: Existing file '/home/kachick/.config/xdg-terminals.list.backup' would be clobbered by backing up '/home/kachick/.config/xdg-terminals.list'
 ```
-

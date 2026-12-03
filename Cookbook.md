@@ -1,40 +1,34 @@
-Incremental search text
----
+## Incremental search text
 
-* ctrl-f
-* `rg-fzf`
-* `_tv_text_then_edit`
-* `hx` -> space-/
+- ctrl-f
+- `rg-fzf`
+- `_tv_text_then_edit`
+- `hx` -> space-/
 
-Filer
----
+## Filer
 
-* ctrl-t
-* `walk`
-* `hx .`
-* `vim` -> `:FZF`
-* `vim` -> `:e .`
+- ctrl-t
+- `walk`
+- `hx .`
+- `vim` -> `:FZF`
+- `vim` -> `:e .`
 
-Change directory
----
+## Change directory
 
-* alt-c
-* `zi`
-* `cdrepo`
-* `cdtemp`
-* `cdnix $exe`
+- alt-c
+- `zi`
+- `cdrepo`
+- `cdtemp`
+- `cdnix $exe`
 
-Replace text
----
+## Replace text
 
-* `ir $target $replacement`
+- `ir $target $replacement`
 
-Inspect Env
----
+## Inspect Env
 
-* `envs`
+- `envs`
 
-Lightweight git log
----
+## Lightweight git log
 
-* `git lf`
+- `git lf`

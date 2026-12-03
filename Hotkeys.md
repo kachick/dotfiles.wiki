@@ -1,11 +1,9 @@
-gurk-rs
----
+## gurk-rs
 
 - `alt+enter`: Toggle multi-line mode
 - `F1`: Display keybindings
 
-Spotify (PWA)
----
+## Spotify (PWA)
 
 - `Ctrl+./`: List keys
 - `Space`: Toggle Stop

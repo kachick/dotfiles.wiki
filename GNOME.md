@@ -14,7 +14,7 @@ ref: https://askubuntu.com/questions/226755/how-to-open-nautilus-at-current-comm
 
 ## How to persist the config?
 
-Basically it should be done by `gsettings set`. And you can get the key and value by `dconf watch /` while changing in UI.  
+Basically it should be done by `gsettings set`. And you can get the key and value by `dconf watch /` while changing in UI.\
 However some options don't appear in dconf. I don't know the entire list. At least battery related options are the one.
 
 ![Screenshot From 2025-06-26 13-53-26](https://github.com/user-attachments/assets/1040aace-f87a-4a23-b41c-4208b0af9150)

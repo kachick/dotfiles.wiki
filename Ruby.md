@@ -3,7 +3,7 @@
 In Ubuntu + Nix
 
 For example https://github.com/licensee/licensee
-It requires native extension rugged. These depending C extensions are an annoy issue for using Ruby. See https://github.com/licensee/licensee/issues/66  
+It requires native extension rugged. These depending C extensions are an annoy issue for using Ruby. See https://github.com/licensee/licensee/issues/66 \
 On the other hand, nixpkgs having licensee as a package. However it is not the latest.
 licensee provides Dockerfile, however it is annoy to load and run for local files.
 
@@ -23,8 +23,8 @@ Do not giveup for against the PATH missing warning, binary is there. You can use
 
 # Container
 
-Nix is not a perfect solution if I want to use ruby-head or use latest stable which is not yet merged in nixpkgs.    
-Using a container may cover the use-case. 
+Nix is not a perfect solution if I want to use ruby-head or use latest stable which is not yet merged in nixpkgs.\
+Using a container may cover the use-case.
 
 https://github.com/ruby/docker-images/pkgs/container/ruby is a solution.
 
@@ -46,7 +46,7 @@ baz
 
 # setup-ruby
 
-It has time lag for latest releases. And required to run workflow dispatch for triggering the bot.  
+It has time lag for latest releases. And required to run workflow dispatch for triggering the bot.\
 So I note here how to create the diff in local.
 
 ```
@@ -58,7 +58,7 @@ nix-shell \
 
 # one‐liner
 
-Ruby has strong regex engine and fluent syntax. So useful for filter commands.  
+Ruby has strong regex engine and fluent syntax. So useful for filter commands.\
 However I can't remember the options in this 10+ years. So noted here
 
 ### sed

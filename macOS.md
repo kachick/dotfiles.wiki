@@ -41,4 +41,4 @@ See [GH-838](https://github.com/kachick/dotfiles/issues/838)
 
 ## Links
 
-* https://github.com/NixOS/nixpkgs/issues/116341
+- https://github.com/NixOS/nixpkgs/issues/116341

@@ -18,4 +18,3 @@ Tailscale requires root operations and systemd entry. So prefer official install
 curl -fsSL https://tailscale.com/install.sh | sh
 sudo tailscale up
 ```
-

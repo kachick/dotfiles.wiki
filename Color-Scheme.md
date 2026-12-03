@@ -1,13 +1,11 @@
-Want
----
+## Want
 
 - Darker for dark background
 - No strong red
 - No red normal syntax
 - Blue, Green, Orange
 
-Candidates
----
+## Candidates
 
 - iceberg
 - https://github.com/bswinnerton/base16-zed/blob/4c8147de896707dc3bb28b2897b4902d3a3d430d/themes/base16-sandcastle.json#L7

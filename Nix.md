@@ -2,7 +2,7 @@
 
 - https://github.com/NixOS/nixpkgs/issues/31684#issuecomment-345359776
 
-## How to override 
+## How to override
 
 - https://nixos.wiki/wiki/Overlays#Overriding_a_version
 - https://stackoverflow.com/questions/65970915/how-can-i-override-a-package-source-in-nix

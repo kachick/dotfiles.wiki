@@ -2,8 +2,8 @@
 
 Only need [E] subkey in vault
 
-* Don't touch main(sec) key
-* Don't touch [S] and [C] key. 
+- Don't touch main(sec) key
+- Don't touch [S] and [C] key.
 
 ```bash
 export PGP_SUB_E_ID=YOUR_PGP_SUBKEY_FOR_ENCRYPTION_ID
@@ -66,14 +66,14 @@ passage git init
 
 ## How to modify flags in existing keys
 
-* gpg: `change-usage`: https://security.stackexchange.com/a/206766
-* sq: No options for now. 
-    - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/37
-    - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/208
+- gpg: `change-usage`: https://security.stackexchange.com/a/206766
+- sq: No options for now.
+  - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/37
+  - https://gitlab.com/sequoia-pgp/sequoia-sq/-/issues/208
 
 ## How to modify comments in existing keys
 
-* No. `gpg --edit-key`, `uid n`, `notation` is another feature.
+- No. `gpg --edit-key`, `uid n`, `notation` is another feature.
 
 ## Extend the expire of both main[(S)C] and sub keys
 
@@ -84,13 +84,13 @@ gpg --armor --export --export-options export-minimal 'FINGERPRINT-SUB-S' # Uploa
 
 ## Why sequoia-sq and gpg
 
-See [GH-830](https://github.com/kachick/dotfiles/issues/830)  
+See [GH-830](https://github.com/kachick/dotfiles/issues/830)
 
 I prefer gpg-sq for the alt, however it and the wrappers do not support much of features likely edit and agents.
-Therefore basically you also still need gpg for now. 
+Therefore basically you also still need gpg for now.
 
-If you faced to decrypt error with gpg-sq, check it with `sq decrypt`. It displays error details.  
-For example, `1: AEAD Encrypted Data Packet v1 is not considered secure`  
+If you faced to decrypt error with gpg-sq, check it with `sq decrypt`. It displays error details.\
+For example, `1: AEAD Encrypted Data Packet v1 is not considered secure`\
 This is caused by encrypted non configured gpg for the AEAD. Disable it with showpref/setpref if you still use gpg.
 
 ## sequoia-sq
@@ -108,9 +108,9 @@ TODO: <UPDATE ME>
   From man
 
   ```
-         --list-secret-keys
-         -K     List the specified secret keys.  If no keys are specified, then all known secret keys are listed.  A # after the initial tags sec or ssb means that the secret key or subkey is currently not usable.  We also say that this key has been taken offline (for example, a
-                primary key can be taken offline by exporting the key using the command --export-secret-subkeys).  A > after these tags indicate that the key is stored on a smartcard.  See also --list-keys.
+  --list-secret-keys
+  -K     List the specified secret keys.  If no keys are specified, then all known secret keys are listed.  A # after the initial tags sec or ssb means that the secret key or subkey is currently not usable.  We also say that this key has been taken offline (for example, a
+         primary key can be taken offline by exporting the key using the command --export-secret-subkeys).  A > after these tags indicate that the key is stored on a smartcard.  See also --list-keys.
   ```
 
 - How to list keys?
@@ -132,6 +132,3 @@ TODO: <UPDATE ME>
     - Append `!` suffix
     - Don't use pipe. I have faced errors in connecting to age...
   - `gpg --export-secret-keys --armor > gpg-private.keys.bak` # You should avoid this as much as possible. This way is including all keys.
-
-
-

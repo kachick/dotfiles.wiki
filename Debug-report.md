@@ -2,7 +2,7 @@
 </etc/os-release
 ```
 
-display much noisy information including hostname.  
+display much noisy information including hostname.\
 so... if no required distro names, uname with several options might be enough?
 
 ```console
